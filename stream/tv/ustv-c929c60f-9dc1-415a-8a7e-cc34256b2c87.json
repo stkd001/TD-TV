@@ -1,20 +1,12 @@
 {
   "streams": [
     {
-      "url": "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8",
+      "url": "http://186.33.57.100:8000/play/a1hs/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
-      "name": "☀️ 1080P Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:STREAMING"
-    },
-    {
-      "url": "http://88.212.15.50/live/test_hgtv_hevc_25p/playlist.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "☀️ 1080P Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:88"
+      "name": "☀️ 720P Sunroom",
+      "description": "🔴 LIVE • TD-TV\nHV:186 · Unverified"
     },
     {
       "url": "http://205.235.6.29:8000/play/a0ym/index.m3u8",
@@ -22,15 +14,7 @@
         "notWebReady": true
       },
       "name": "☀️ SD Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:205"
-    },
-    {
-      "url": "http://38.87.224.19:2220/play/a01p/index.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "☀️ SD Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:38"
+      "description": "🔴 LIVE • TD-TV\nHV:205 · Unverified"
     },
     {
       "url": "https://i.mjh.nz/.r/sky-hgtv.m3u8",
@@ -38,7 +22,7 @@
         "notWebReady": true
       },
       "name": "☀️ SD Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:I"
+      "description": "🔴 LIVE • TD-TV\nHV:I · Unverified"
     },
     {
       "url": "http://38.190.100.202:8000/play/a061/index.m3u8",
@@ -46,7 +30,23 @@
         "notWebReady": true
       },
       "name": "☀️ SD Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:38"
+      "description": "🔴 LIVE • TD-TV\nHV:38 · Unverified"
+    },
+    {
+      "url": "http://181.224.255.210:8001/play/a0mp/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "☀️ SD Sunroom",
+      "description": "🔴 LIVE • TD-TV\nHV:181 · Unverified"
+    },
+    {
+      "url": "http://92.83.151.161:8808/play/a051/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "☀️ SD Sunroom",
+      "description": "🔴 LIVE • TD-TV\nHV:92 · Unverified"
     }
   ]
 }

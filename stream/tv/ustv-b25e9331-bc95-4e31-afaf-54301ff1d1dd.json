@@ -1,12 +1,3 @@
 {
-  "streams": [
-    {
-      "url": "http://185.227.34.179:8080/disney-xd/index.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "☀️ SD Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:185"
-    }
-  ]
+  "streams": []
 }

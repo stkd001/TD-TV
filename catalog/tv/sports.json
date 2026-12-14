@@ -32,60 +32,12 @@
       ],
       "streams": [
         {
-          "url": "https://jmp2.uk/stvp-CABA8000043F",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:JMP2"
-        },
-        {
-          "url": "https://live-manifest.production-public.tubi.io/live/2fd3d156-b63c-47c8-9d04-5961ddd9cee8/playlist.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:LIVE-MANIFES"
-        },
-        {
-          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:DC1644A9JAZG"
-        },
-        {
           "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
           "behaviorHints": {
             "notWebReady": true
           },
           "name": "SD",
           "description": "HV:BEIN-XTRA-BE"
-        },
-        {
-          "url": "https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:AMG01334-BEI"
-        },
-        {
-          "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99991387/hls/playlist.m3u8?ads.xumo_channelId=99991387&ads.xumo_streamId=99991387&ads.channelId=99991387&ads.channelName=beINSports_us&ads.xumo_channelName=beINSports&ads.caid=beINSports&ads.csid=xumo_web_beINSports_ssai&ads.genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_content_genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_coppa=0&ads.xumo_contentId=1832&ads.xumo_contentName=beINSports&ads.xumo_providerId=1832&ads.xumo_providerName=beINSports&ads._fw_ifa_type=&ads._fw_did=3bca33f6-40f9-49ca-ade8-7d09e21b6b36&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:DBRB49PJOYMG"
-        },
-        {
-          "url": "https://bein-beinxtrasports-firetv.amagi.tv/playlist.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:BEIN-BEINXTR"
         },
         {
           "url": "https://bein-xtra-xumo.amagi.tv/hls/amagi_hls_data_beinAAAAA-bein-xtra-xumoA/CDN/master.m3u8?is_lat=[IS_LAT]&us_privacy=[CCPA_Value]",
@@ -96,38 +48,6 @@
           "description": "HV:BEIN-XTRA-XU"
         },
         {
-          "url": "https://streams2.sofast.tv/ptnr-khabriya/title-Xtrasports_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/0690efb6-aa43-44a6-94a2-cfcf4c533aa0/manifest.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:STREAMS2"
-        },
-        {
-          "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99991387/hls/playlist.m3u8?ads.xumo_channelId=99991387&ads.xumo_streamId=99991387&ads.channelId=99991387&ads.channelName=beINSports_us&ads.xumo_channelName=beINSports&ads.caid=beINSports&ads.csid=xumo_web_beINSports_ssai&ads.genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_content_genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_coppa=0&ads.xumo_contentId=1832&ads.xumo_contentName=beINSports&ads.xumo_providerId=1832&ads.xumo_providerName=beINSports&ads._fw_ifa_type=&ads._fw_did=361d4b49-e6f1-4159-bf06-02d0ef411cd8&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:DBRB49PJOYMG"
-        },
-        {
-          "url": "https://dapdwco2fkcoa.cloudfront.net/hls/playlist.m3u8?ads.xumo_channelId=88887753&ads.xumo_streamId=88887753&ads.csid=vidaa_beinsports_ssai&ads.caid=beINSports&ads.appName=%7BADS.APP_NAME%7D&ads.appVersion=1&ads._fw_app_bundle=%7BADS.APP_BUNDLE%7D&ads._fw_content_category=IAB1-7&ads._fw_content_genre=television&ads._fw_content_language=en&ads._fw_content_rating=tv-pg&ads._fw_deviceMake=%7BADS.BRAND_NAME%7D&ads._fw_device_model=%7BADS.DEVICE_OSV%7D&ads._fw_devicetype=%7BADS.DEVICE_TYPE%7D&ads._fw_coppa=0&ads._fw_gdpr_consent=%7BADS.GDPR_CONSENT%7D&ads._fw_gdpr=%7BADS.GDPR%7D&ads._fw_is_lat=%7BADS.DNT%7D&ads._fw_us_privacy=%7BADS.US_PRIVACY%7D&ads._fw_h_x_country=%7BADS.DEVICE_COUNTRY%7D&ads._fw_player_width=%7BADS.W%7D&ads._fw_player_height=%7BADS.H%7D&ads.vauth=%7BADS.VAUTH%7D&ads.xumo_contentId=1832&ads.xumo_contentName=beINSports&ads.xumo_ifa=%7BADS.IFA%7D&ads.xumo_ifaType=%7BADS.IFA_TYPE%7D&ads.xumo_providerId=1832&ads.xumo_providerName=beINSports&ads.client_section=beinsports_beinsports&ads.vidaa_providername=beINSports&ads._fw_app_store_url=%7BADS.APP_STORE_URL%7D&ads.vidaa_ads_param=1188362017&ads.vidaa_ads_contentType=600007&ads.vidaa_ads_contentId=9603",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:DAPDWCO2FKCO"
-        },
-        {
-          "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99991387/hls/playlist.m3u8?ads.xumo_channelId=99991387&ads.xumo_streamId=99991387&ads.channelId=99991387&ads.channelName=beINSports_us&ads.xumo_channelName=beINSports&ads.caid=beINSports&ads.csid=xumo_web_beINSports_ssai&ads.genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_content_genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_coppa=0&ads.xumo_contentId=1832&ads.xumo_contentName=beINSports&ads.xumo_providerId=1832&ads.xumo_providerName=beINSports&ads._fw_ifa_type=&ads._fw_did=7256f6ad-2c28-4a97-b5b5-dd736c84a81a&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:DBRB49PJOYMG"
-        },
-        {
           "url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5df975e2b27cf5000921c102/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
           "behaviorHints": {
             "notWebReady": true
@@ -136,12 +56,76 @@
           "description": "HV:SERVICE-STIT"
         },
         {
+          "url": "https://jmp2.uk/stvp-CABA8000043F",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:JMP2 · Unverified"
+        },
+        {
+          "url": "https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:AMG01334-BEI · Unverified"
+        },
+        {
+          "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99991387/hls/playlist.m3u8?ads.xumo_channelId=99991387&ads.xumo_streamId=99991387&ads.channelId=99991387&ads.channelName=beINSports_us&ads.xumo_channelName=beINSports&ads.caid=beINSports&ads.csid=xumo_web_beINSports_ssai&ads.genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_content_genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_coppa=0&ads.xumo_contentId=1832&ads.xumo_contentName=beINSports&ads.xumo_providerId=1832&ads.xumo_providerName=beINSports&ads._fw_ifa_type=&ads._fw_did=3bca33f6-40f9-49ca-ade8-7d09e21b6b36&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:DBRB49PJOYMG · Unverified"
+        },
+        {
+          "url": "https://bein-beinxtrasports-firetv.amagi.tv/playlist.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:BEIN-BEINXTR · Unverified"
+        },
+        {
+          "url": "https://streams2.sofast.tv/ptnr-khabriya/title-Xtrasports_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/0690efb6-aa43-44a6-94a2-cfcf4c533aa0/manifest.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:STREAMS2 · Unverified"
+        },
+        {
+          "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99991387/hls/playlist.m3u8?ads.xumo_channelId=99991387&ads.xumo_streamId=99991387&ads.channelId=99991387&ads.channelName=beINSports_us&ads.xumo_channelName=beINSports&ads.caid=beINSports&ads.csid=xumo_web_beINSports_ssai&ads.genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_content_genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_coppa=0&ads.xumo_contentId=1832&ads.xumo_contentName=beINSports&ads.xumo_providerId=1832&ads.xumo_providerName=beINSports&ads._fw_ifa_type=&ads._fw_did=361d4b49-e6f1-4159-bf06-02d0ef411cd8&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:DBRB49PJOYMG · Unverified"
+        },
+        {
+          "url": "https://dapdwco2fkcoa.cloudfront.net/hls/playlist.m3u8?ads.xumo_channelId=88887753&ads.xumo_streamId=88887753&ads.csid=vidaa_beinsports_ssai&ads.caid=beINSports&ads.appName=%7BADS.APP_NAME%7D&ads.appVersion=1&ads._fw_app_bundle=%7BADS.APP_BUNDLE%7D&ads._fw_content_category=IAB1-7&ads._fw_content_genre=television&ads._fw_content_language=en&ads._fw_content_rating=tv-pg&ads._fw_deviceMake=%7BADS.BRAND_NAME%7D&ads._fw_device_model=%7BADS.DEVICE_OSV%7D&ads._fw_devicetype=%7BADS.DEVICE_TYPE%7D&ads._fw_coppa=0&ads._fw_gdpr_consent=%7BADS.GDPR_CONSENT%7D&ads._fw_gdpr=%7BADS.GDPR%7D&ads._fw_is_lat=%7BADS.DNT%7D&ads._fw_us_privacy=%7BADS.US_PRIVACY%7D&ads._fw_h_x_country=%7BADS.DEVICE_COUNTRY%7D&ads._fw_player_width=%7BADS.W%7D&ads._fw_player_height=%7BADS.H%7D&ads.vauth=%7BADS.VAUTH%7D&ads.xumo_contentId=1832&ads.xumo_contentName=beINSports&ads.xumo_ifa=%7BADS.IFA%7D&ads.xumo_ifaType=%7BADS.IFA_TYPE%7D&ads.xumo_providerId=1832&ads.xumo_providerName=beINSports&ads.client_section=beinsports_beinsports&ads.vidaa_providername=beINSports&ads._fw_app_store_url=%7BADS.APP_STORE_URL%7D&ads.vidaa_ads_param=1188362017&ads.vidaa_ads_contentType=600007&ads.vidaa_ads_contentId=9603",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:DAPDWCO2FKCO · Unverified"
+        },
+        {
+          "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99991387/hls/playlist.m3u8?ads.xumo_channelId=99991387&ads.xumo_streamId=99991387&ads.channelId=99991387&ads.channelName=beINSports_us&ads.xumo_channelName=beINSports&ads.caid=beINSports&ads.csid=xumo_web_beINSports_ssai&ads.genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_content_genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_coppa=0&ads.xumo_contentId=1832&ads.xumo_contentName=beINSports&ads.xumo_providerId=1832&ads.xumo_providerName=beINSports&ads._fw_ifa_type=&ads._fw_did=7256f6ad-2c28-4a97-b5b5-dd736c84a81a&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:DBRB49PJOYMG · Unverified"
+        },
+        {
           "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99991387/hls/playlist.m3u8?ads.xumo_channelId=99991387&ads.xumo_streamId=99991387&ads.channelId=99991387&ads.channelName=beINSports_us&ads.xumo_channelName=beINSports&ads.caid=beINSports&ads.csid=xumo_web_beINSports_ssai&ads.genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_content_genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_coppa=0&ads.xumo_contentId=1832&ads.xumo_contentName=beINSports&ads.xumo_providerId=1832&ads.xumo_providerName=beINSports&ads._fw_ifa_type=&ads._fw_did=9726a493-8761-4d2a-90c7-160e6101f4c8&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay",
           "behaviorHints": {
             "notWebReady": true
           },
           "name": "SD",
-          "description": "HV:DBRB49PJOYMG"
+          "description": "HV:DBRB49PJOYMG · Unverified"
         },
         {
           "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99991387/hls/playlist.m3u8?ads.xumo_channelId=99991387&ads.xumo_streamId=99991387&ads.channelId=99991387&ads.channelName=beINSports_us&ads.xumo_channelName=beINSports&ads.caid=beINSports&ads.csid=xumo_web_beINSports_ssai&ads.genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_content_genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_coppa=0&ads.xumo_contentId=1832&ads.xumo_contentName=beINSports&ads.xumo_providerId=1832&ads.xumo_providerName=beINSports&ads._fw_ifa_type=&ads._fw_did=3e709600-a39e-48a8-936d-c0027a4f6051&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay",
@@ -149,7 +133,7 @@
             "notWebReady": true
           },
           "name": "SD",
-          "description": "HV:DBRB49PJOYMG"
+          "description": "HV:DBRB49PJOYMG · Unverified"
         },
         {
           "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99991387/hls/playlist.m3u8?ads.xumo_channelId=99991387&ads.xumo_streamId=99991387&ads.channelId=99991387&ads.channelName=beINSports_us&ads.xumo_channelName=beINSports&ads.caid=beINSports&ads.csid=xumo_web_beINSports_ssai&ads.genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_content_genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_coppa=0&ads.xumo_contentId=1832&ads.xumo_contentName=beINSports&ads.xumo_providerId=1832&ads.xumo_providerName=beINSports&ads._fw_ifa_type=&ads._fw_did=c3146fb8-8ab7-4bf7-891b-2b6f16848bf9&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay",
@@ -157,7 +141,7 @@
             "notWebReady": true
           },
           "name": "SD",
-          "description": "HV:DBRB49PJOYMG"
+          "description": "HV:DBRB49PJOYMG · Unverified"
         },
         {
           "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99991387/hls/playlist.m3u8?ads.xumo_channelId=99991387&ads.xumo_streamId=99991387&ads.channelId=99991387&ads.channelName=beINSports_us&ads.xumo_channelName=beINSports&ads.caid=beINSports&ads.csid=xumo_web_beINSports_ssai&ads.genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_content_genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_coppa=0&ads.xumo_contentId=1832&ads.xumo_contentName=beINSports&ads.xumo_providerId=1832&ads.xumo_providerName=beINSports&ads._fw_ifa_type=&ads._fw_did=f4bb4426-a3f8-4b3f-84b2-b1ba92af1f76&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay",
@@ -165,7 +149,7 @@
             "notWebReady": true
           },
           "name": "SD",
-          "description": "HV:DBRB49PJOYMG"
+          "description": "HV:DBRB49PJOYMG · Unverified"
         },
         {
           "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99991387/hls/playlist.m3u8?ads.xumo_channelId=99991387&ads.xumo_streamId=99991387&ads.channelId=99991387&ads.channelName=beINSports_us&ads.xumo_channelName=beINSports&ads.caid=beINSports&ads.csid=xumo_web_beINSports_ssai&ads.genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_content_genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_coppa=0&ads.xumo_contentId=1832&ads.xumo_contentName=beINSports&ads.xumo_providerId=1832&ads.xumo_providerName=beINSports&ads._fw_ifa_type=&ads._fw_did=6e73621a-a6f3-4d41-91d3-097e9fbbdedb&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay",
@@ -173,7 +157,7 @@
             "notWebReady": true
           },
           "name": "SD",
-          "description": "HV:DBRB49PJOYMG"
+          "description": "HV:DBRB49PJOYMG · Unverified"
         },
         {
           "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99991387/hls/playlist.m3u8?ads.xumo_channelId=99991387&ads.xumo_streamId=99991387&ads.channelId=99991387&ads.channelName=beINSports_us&ads.xumo_channelName=beINSports&ads.caid=beINSports&ads.csid=xumo_web_beINSports_ssai&ads.genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_content_genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_coppa=0&ads.xumo_contentId=1832&ads.xumo_contentName=beINSports&ads.xumo_providerId=1832&ads.xumo_providerName=beINSports&ads._fw_ifa_type=&ads._fw_did=3f5213f2-5193-403f-90eb-59fa8baa8867&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay",
@@ -181,7 +165,7 @@
             "notWebReady": true
           },
           "name": "SD",
-          "description": "HV:DBRB49PJOYMG"
+          "description": "HV:DBRB49PJOYMG · Unverified"
         },
         {
           "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99991387/hls/playlist.m3u8?ads.xumo_channelId=99991387&ads.xumo_streamId=99991387&ads.channelId=99991387&ads.channelName=beINSports_us&ads.xumo_channelName=beINSports&ads.caid=beINSports&ads.csid=xumo_web_beINSports_ssai&ads.genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_content_genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_coppa=0&ads.xumo_contentId=1832&ads.xumo_contentName=beINSports&ads.xumo_providerId=1832&ads.xumo_providerName=beINSports&ads._fw_ifa_type=&ads._fw_did=41fff6ab-709d-4019-9ef7-e827f31cc06f&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay",
@@ -189,7 +173,15 @@
             "notWebReady": true
           },
           "name": "SD",
-          "description": "HV:DBRB49PJOYMG"
+          "description": "HV:DBRB49PJOYMG · Unverified"
+        },
+        {
+          "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99991387/hls/playlist.m3u8?ads.xumo_channelId=99991387&ads.xumo_streamId=99991387&ads.channelId=99991387&ads.channelName=beINSports_us&ads.xumo_channelName=beINSports&ads.caid=beINSports&ads.csid=xumo_web_beINSports_ssai&ads.genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_content_genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_coppa=0&ads.xumo_contentId=1832&ads.xumo_contentName=beINSports&ads.xumo_providerId=1832&ads.xumo_providerName=beINSports&ads._fw_ifa_type=&ads._fw_did=b45b44eb-73b5-4813-aa70-8397575dbd8f&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:DBRB49PJOYMG · Unverified"
         }
       ]
     },
@@ -234,62 +226,6 @@
       ],
       "streams": [
         {
-          "url": "http://205.235.6.29:8000/play/a0wl/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "FHD",
-          "description": "HV:205"
-        },
-        {
-          "url": "http://181.119.215.61:8000/play/a05u/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "FHD",
-          "description": "HV:181"
-        },
-        {
-          "url": "http://181.119.215.61:8000/play/a05r/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "FHD",
-          "description": "HV:181"
-        },
-        {
-          "url": "http://181.224.200.5:2277/play/a02g/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "HD",
-          "description": "HV:181"
-        },
-        {
-          "url": "http://181.78.197.59:8000/play/a07z/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "FHD",
-          "description": "HV:181"
-        },
-        {
-          "url": "http://168.228.44.241:9997/play/a06p/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "FHD",
-          "description": "HV:168"
-        },
-        {
-          "url": "https://cdn-5.nxplay.com.br/ESPN_4/tracks-v2a1/mono.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "Audio",
-          "description": "HV:CDN-5"
-        },
-        {
           "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8",
           "behaviorHints": {
             "notWebReady": true
@@ -298,148 +234,28 @@
           "description": "HV:85"
         },
         {
-          "url": "https://cdn-5.nxplay.com.br/ESPN/tracks-v2a1/mono.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "Audio",
-          "description": "HV:CDN-5"
-        },
-        {
-          "url": "http://158.172.217.18:8000/play/a00u/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:158"
-        },
-        {
-          "url": "http://158.172.217.18:8000/play/a00h/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:158"
-        },
-        {
-          "url": "http://158.172.217.18:8000/play/a023/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:158"
-        },
-        {
-          "url": "http://45.167.1.138:8000/play/a03l",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:45"
-        },
-        {
-          "url": "http://45.167.1.138:8000/play/a01p",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "FHD",
-          "description": "HV:45"
-        },
-        {
-          "url": "http://45.167.1.138:8000/play/a02k",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:45"
-        },
-        {
-          "url": "http://45.167.1.138:8000/play/a06c",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "FHD",
-          "description": "HV:45"
-        },
-        {
-          "url": "http://45.167.1.138:8000/play/a02l",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:45"
-        },
-        {
-          "url": "http://45.167.1.138:8000/play/a04g",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:45"
-        },
-        {
-          "url": "http://45.167.1.138:8000/play/a04u",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "FHD",
-          "description": "HV:45"
-        },
-        {
-          "url": "http://45.167.1.138:8000/play/a01b",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:45"
-        },
-        {
-          "url": "http://45.167.1.138:8000/play/a06d",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "FHD",
-          "description": "HV:45"
-        },
-        {
           "url": "http://45.167.1.138:8000/play/a06a",
           "behaviorHints": {
             "notWebReady": true
           },
           "name": "FHD",
-          "description": "HV:45"
+          "description": "HV:45 · Unverified"
         },
         {
-          "url": "http://181.78.211.244:8005/play/a08q/index.m3u8",
+          "url": "http://181.119.215.61:8000/play/a05r/index.m3u8",
           "behaviorHints": {
             "notWebReady": true
           },
-          "name": "HD",
-          "description": "HV:181"
+          "name": "FHD",
+          "description": "HV:181 · Unverified"
         },
         {
-          "url": "https://cdn-5.nxplay.com.br/ESPN_3/tracks-v2a1/mono.m3u8",
+          "url": "http://168.228.44.241:9997/play/a06p/index.m3u8",
           "behaviorHints": {
             "notWebReady": true
           },
-          "name": "Audio",
-          "description": "HV:CDN-5"
-        },
-        {
-          "url": "http://45.134.141.161:2200/ARG/ESPN_Premium_Argentina_HD/tracks-v1a1/mono.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "HD",
-          "description": "HV:45"
-        },
-        {
-          "url": "http://38.190.100.202:8000/play/a010/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "HD",
-          "description": "HV:38"
+          "name": "FHD",
+          "description": "HV:168 · Unverified"
         },
         {
           "url": "http://38.190.100.202:8000/play/a028/index.m3u8",
@@ -447,15 +263,7 @@
             "notWebReady": true
           },
           "name": "HD",
-          "description": "HV:38"
-        },
-        {
-          "url": "http://38.190.100.202:8000/play/a00v/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "HD",
-          "description": "HV:38"
+          "description": "HV:38 · Unverified"
         },
         {
           "url": "http://38.190.100.202:8000/play/a00p/index.m3u8",
@@ -463,15 +271,7 @@
             "notWebReady": true
           },
           "name": "HD",
-          "description": "HV:38"
-        },
-        {
-          "url": "http://38.190.100.202:8000/play/a05o/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "HD",
-          "description": "HV:38"
+          "description": "HV:38 · Unverified"
         },
         {
           "url": "http://38.190.100.202:8000/play/a04x/index.m3u8",
@@ -479,39 +279,7 @@
             "notWebReady": true
           },
           "name": "FHD",
-          "description": "HV:38"
-        },
-        {
-          "url": "http://38.190.100.202:8000/play/a018/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "HD",
-          "description": "HV:38"
-        },
-        {
-          "url": "http://38.190.100.202:8000/play/a01b/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "HD",
-          "description": "HV:38"
-        },
-        {
-          "url": "http://181.224.255.210:8001/play/a0sd/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "HD",
-          "description": "HV:181"
-        },
-        {
-          "url": "http://181.224.255.210:8001/play/a0pt/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "HD",
-          "description": "HV:181"
+          "description": "HV:38 · Unverified"
         },
         {
           "url": "http://181.224.200.5:2277/play/a02k/index.m3u8",
@@ -519,23 +287,7 @@
             "notWebReady": true
           },
           "name": "HD",
-          "description": "HV:181"
-        },
-        {
-          "url": "http://181.224.200.5:2277/play/a02h/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "HD",
-          "description": "HV:181"
-        },
-        {
-          "url": "http://181.224.200.5:2277/play/aa07/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "HD",
-          "description": "HV:181"
+          "description": "HV:181 · Unverified"
         },
         {
           "url": "http://181.119.215.61:8000/play/a05x/index.m3u8",
@@ -543,15 +295,7 @@
             "notWebReady": true
           },
           "name": "FHD",
-          "description": "HV:181"
-        },
-        {
-          "url": "http://181.119.215.61:8000/play/a05t/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "FHD",
-          "description": "HV:181"
+          "description": "HV:181 · Unverified"
         },
         {
           "url": "http://181.119.215.61:8000/play/a05y/index.m3u8",
@@ -559,7 +303,7 @@
             "notWebReady": true
           },
           "name": "FHD",
-          "description": "HV:181"
+          "description": "HV:181 · Unverified"
         },
         {
           "url": "http://205.235.6.29:8000/play/a11h/index.m3u8",
@@ -567,71 +311,7 @@
             "notWebReady": true
           },
           "name": "HD",
-          "description": "HV:205"
-        },
-        {
-          "url": "http://205.235.6.29:8000/play/a0zv/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:205"
-        },
-        {
-          "url": "http://205.235.6.29:8000/play/a0zf/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "HD",
-          "description": "HV:205"
-        },
-        {
-          "url": "http://45.228.234.9:8000/play/a05h/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "FHD",
-          "description": "HV:45"
-        },
-        {
-          "url": "http://45.228.234.9:8000/play/a05j/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:45"
-        },
-        {
-          "url": "http://45.228.234.9:8000/play/a05m/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "FHD",
-          "description": "HV:45"
-        },
-        {
-          "url": "http://45.228.234.9:8000/play/a05i/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "FHD",
-          "description": "HV:45"
-        },
-        {
-          "url": "http://45.228.234.9:8000/play/a05c/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "FHD",
-          "description": "HV:45"
-        },
-        {
-          "url": "http://45.228.234.62:8000/play/a058/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:45"
+          "description": "HV:205 · Unverified"
         },
         {
           "url": "http://45.228.234.62:8000/play/a07q/index.m3u8",
@@ -639,23 +319,7 @@
             "notWebReady": true
           },
           "name": "FHD",
-          "description": "HV:45"
-        },
-        {
-          "url": "http://45.228.234.62:8000/play/a046/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:45"
-        },
-        {
-          "url": "http://45.228.234.62:8000/play/a004/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "FHD",
-          "description": "HV:45"
+          "description": "HV:45 · Unverified"
         },
         {
           "url": "http://45.228.234.62:8000/play/a07r/index.m3u8",
@@ -663,7 +327,7 @@
             "notWebReady": true
           },
           "name": "SD",
-          "description": "HV:45"
+          "description": "HV:45 · Unverified"
         },
         {
           "url": "http://45.228.234.62:8000/play/a006/index.m3u8",
@@ -671,15 +335,7 @@
             "notWebReady": true
           },
           "name": "FHD",
-          "description": "HV:45"
-        },
-        {
-          "url": "http://45.228.234.62:8000/play/a005/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "FHD",
-          "description": "HV:45"
+          "description": "HV:45 · Unverified"
         },
         {
           "url": "http://45.228.234.62:8000/play/a002/index.m3u8",
@@ -687,7 +343,7 @@
             "notWebReady": true
           },
           "name": "FHD",
-          "description": "HV:45"
+          "description": "HV:45 · Unverified"
         },
         {
           "url": "http://181.224.200.5:2277/play/a02o/index.m3u8",
@@ -695,23 +351,47 @@
             "notWebReady": true
           },
           "name": "HD",
-          "description": "HV:181"
+          "description": "HV:181 · Unverified"
         },
         {
-          "url": "http://181.224.200.5:2277/play/a02l/index.m3u8",
+          "url": "https://tvsen5.aynaott.com/espn/index.m3u8?e=1784102528&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d701f3665e12964090ddd656a9a89c29",
           "behaviorHints": {
             "notWebReady": true
           },
-          "name": "HD",
-          "description": "HV:181"
+          "name": "SD",
+          "description": "HV:TVSEN5 · Unverified"
         },
         {
-          "url": "http://181.78.12.119:16123/play/ch19/index.m3u8",
+          "url": "https://tvsen5.aynaott.com/espn/index.m3u8?e=1784102653&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=fbc560646ea38d9fce118fcd264926c5",
           "behaviorHints": {
             "notWebReady": true
           },
-          "name": "HD",
-          "description": "HV:181"
+          "name": "SD",
+          "description": "HV:TVSEN5 · Unverified"
+        },
+        {
+          "url": "http://186.33.57.100:8000/play/a1kq/index.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "FHD",
+          "description": "HV:186 · Unverified"
+        },
+        {
+          "url": "http://181.78.106.127:5000/play/a0qf/index.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:181 · Unverified"
+        },
+        {
+          "url": "http://181.78.106.127:5000/play/ca033/index.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "FHD",
+          "description": "HV:181 · Unverified"
         }
       ]
     },
@@ -731,22 +411,6 @@
       ],
       "streams": [
         {
-          "url": "http://181.119.215.61:8000/play/a05s/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "FHD",
-          "description": "HV:181"
-        },
-        {
-          "url": "https://cdn-5.nxplay.com.br/ESPN_2/tracks-v2a1/mono.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "Audio",
-          "description": "HV:CDN-5"
-        },
-        {
           "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8",
           "behaviorHints": {
             "notWebReady": true
@@ -755,100 +419,12 @@
           "description": "HV:85"
         },
         {
-          "url": "http://158.172.217.18:8000/play/a02u/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:158"
-        },
-        {
-          "url": "http://158.172.217.18:8000/play/a0ny/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "HD",
-          "description": "HV:158"
-        },
-        {
-          "url": "http://158.172.217.18:8000/play/a00t/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:158"
-        },
-        {
-          "url": "http://45.167.1.138:8000/play/a03m",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:45"
-        },
-        {
-          "url": "http://45.167.1.138:8000/play/a06b",
+          "url": "https://cdn-5.nxplay.com.br/ESPN_2/tracks-v2a1/mono.m3u8",
           "behaviorHints": {
             "notWebReady": true
           },
           "name": "FHD",
-          "description": "HV:45"
-        },
-        {
-          "url": "http://38.211.118.56:50002/play/a0fa/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "HD",
-          "description": "HV:38"
-        },
-        {
-          "url": "http://38.190.100.202:8000/play/a00u/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "HD",
-          "description": "HV:38"
-        },
-        {
-          "url": "http://181.224.200.5:2277/play/a02c/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "HD",
-          "description": "HV:181"
-        },
-        {
-          "url": "http://205.235.6.29:8000/play/a11i/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "HD",
-          "description": "HV:205"
-        },
-        {
-          "url": "http://45.228.234.9:8000/play/a05g/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "FHD",
-          "description": "HV:45"
-        },
-        {
-          "url": "http://45.228.234.62:8000/play/a059/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:45"
-        },
-        {
-          "url": "http://45.228.234.62:8000/play/a003/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "FHD",
-          "description": "HV:45"
+          "description": "HV:CDN-5 · Unverified"
         }
       ]
     },
@@ -868,102 +444,6 @@
       ],
       "streams": [
         {
-          "url": "https://live-manifest.production-public.tubi.io/live/6035c7fd-efff-4ec7-93dc-aa0c7a58ba47/playlist.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "Audio",
-          "description": "HV:LIVE-MANIFES"
-        },
-        {
-          "url": "https://jmp2.uk/rok-0fc01f1136055d89bae495ba92eff445.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:JMP2"
-        },
-        {
-          "url": "https://jmp2.uk/plu-5a74b8e1e22a61737979c6bf.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:JMP2"
-        },
-        {
-          "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "HD",
-          "description": "HV:85"
-        },
-        {
-          "url": "http://158.172.217.18:8000/play/a01h/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:158"
-        },
-        {
-          "url": "http://158.172.217.18:8000/play/a013/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:158"
-        },
-        {
-          "url": "http://158.172.217.18:8000/play/a014/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:158"
-        },
-        {
-          "url": "https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:D1JZU95OC8FG"
-        },
-        {
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:OTTE"
-        },
-        {
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/dash/enc/oboxe53wyo/out/v1/f7892a9d706d419a846d738fa22ea33e/cenc.mpd",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:OTTE"
-        },
-        {
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/dash/enc/tepjqej1ys/out/v1/c9c9159baee749a19612b1598495859a/cenc.mpd",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:OTTE"
-        },
-        {
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/dash/enc/wybgz0orr8/out/v1/2f6d1612abd44f5883917f8a585b955f/cenc.mpd",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:OTTE"
-        },
-        {
           "url": "https://s11host1.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config13/lg.m3u8?ads.cdnhost=s11host1.localnow.api.cms.amdvids.com&ads.playbackid=2D77A7BA-2E3D-42AA-95DD-72494995A81E&ads.n1=rule_id&ads.v1=CA34390D-452C-4830-B084-998E2DB1A079-1755113457&ads.n3=qp_content_id&ads.v3=2D77A7BA-2E3D-42AA-95DD-72494995A81E&ads.n4=content_name&ads.v4=FOX%20Sports&ads.n21=content_livestream&ads.v21=1&ads.n22=content_custom_1_param&ads.v22=2D77A7BA-2E3D-42AA-95DD-72494995A81E&ads.n23=channel_ext_id&ads.v23=&ads.n24=ip&ads.v24=187.14.239.54&ads.n25=content_custom_2_param&ads.v25=AMDB013655&ads.n26=h&ads.v26=1080&ads.n27=device_make&ads.v27=&ads.n28=dnt&ads.v28=&ads.n29=channel_corp&ads.v29=Fox%20News%20Network&ads.n30=channel_rating&ads.v30=TV-PG&ads.n31=app_bundle&ads.v31=&ads.n32=app_store_url&ads.v32=&ads.n33=content_custom_3_param&ads.v33=channel&ads.n34=cust_devicename&ads.v34=desktop_web&ads.n35=did&ads.v35=&ads.n36=gpp&ads.v36=&ads.n37=channel_name&ads.v37=FOX%20Sports&ads.n38=url&ads.v38=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n39=device_type&ads.v39=&ads.n40=channel_language&ads.v40=en&ads.n41=channel_title&ads.v41=FOX%20Sports&ads.n42=ifa_type&ads.v42=&ads.n43=pos&ads.v43=midroll&ads.n44=content_type&ads.v44=channel&ads.n45=app_name&ads.v45=&ads.n46=w&ads.v46=1920&ads.n47=channel_company_id&ads.v47=AMDP500565&ads.n48=us_privacy&ads.v48=1YNY&ads.n49=channel_genre&ads.v49=Sports&ads.n50=channel_id&ads.v50=2D77A7BA-2E3D-42AA-95DD-72494995A81E&ads.n51=channel_brand_id&ads.v51=AMDB013655&ads.n52=network_name&ads.v52=fox-sports&ads.n53=gpp_sid&ads.v53=&ads.n54=device_model&ads.v54=&ads.n55=content_provider&ads.v55=fox-sports&ads.n56=ua&ads.v56=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n57=app_version&ads.v57=0.0.0&ads.n58=content_producer_name&ads.v58=Fox%20News%20Network",
           "behaviorHints": {
             "notWebReady": true
@@ -980,12 +460,76 @@
           "description": "HV:SERVICE-STIT"
         },
         {
+          "url": "https://jmp2.uk/plu-5a74b8e1e22a61737979c6bf.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:JMP2 · Unverified"
+        },
+        {
+          "url": "https://jmp2.uk/rok-0fc01f1136055d89bae495ba92eff445.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:JMP2 · Unverified"
+        },
+        {
+          "url": "http://158.172.217.18:8000/play/a01h/index.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:158 · Unverified"
+        },
+        {
+          "url": "http://158.172.217.18:8000/play/a013/index.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:158 · Unverified"
+        },
+        {
+          "url": "http://158.172.217.18:8000/play/a014/index.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:158 · Unverified"
+        },
+        {
+          "url": "https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:D1JZU95OC8FG · Unverified"
+        },
+        {
           "url": "http://181.119.215.61:8000/play/a0kj/index.m3u8",
           "behaviorHints": {
             "notWebReady": true
           },
           "name": "FHD",
-          "description": "HV:181"
+          "description": "HV:181 · Unverified"
+        },
+        {
+          "url": "http://186.33.57.100:8000/play/a21u/index.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "FHD",
+          "description": "HV:186 · Unverified"
+        },
+        {
+          "url": "https://live-manifest.production-public.tubi.io/live/6035c7fd-efff-4ec7-93dc-aa0c7a58ba47/playlist.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "Audio",
+          "description": "HV:LIVE-MANIFES · Unverified"
         }
       ]
     },
@@ -1005,12 +549,12 @@
       ],
       "streams": [
         {
-          "url": "http://stream.fs1.tv:8080/hls/webstream.m3u8",
+          "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8",
           "behaviorHints": {
             "notWebReady": true
           },
           "name": "FHD",
-          "description": "HV:STREAM"
+          "description": "HV:85"
         }
       ]
     },
@@ -1035,7 +579,7 @@
             "notWebReady": true
           },
           "name": "SD",
-          "description": "HV:OTTE"
+          "description": "HV:OTTE · Unverified"
         }
       ]
     },
@@ -1055,28 +599,12 @@
       ],
       "streams": [
         {
-          "url": "https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "HD",
-          "description": "HV:DASH4"
-        },
-        {
-          "url": "http://45.167.1.138:8000/play/a05s",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "FHD",
-          "description": "HV:45"
-        },
-        {
           "url": "http://181.119.215.61:8000/play/a04q/index.m3u8",
           "behaviorHints": {
             "notWebReady": true
           },
           "name": "FHD",
-          "description": "HV:181"
+          "description": "HV:181 · Unverified"
         },
         {
           "url": "http://181.119.215.61:8000/play/a0h1/index.m3u8",
@@ -1084,23 +612,7 @@
             "notWebReady": true
           },
           "name": "FHD",
-          "description": "HV:181"
-        },
-        {
-          "url": "http://45.228.234.9:8000/play/a071/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "FHD",
-          "description": "HV:45"
-        },
-        {
-          "url": "http://45.228.234.9:8000/play/a0h1/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "FHD",
-          "description": "HV:45"
+          "description": "HV:181 · Unverified"
         },
         {
           "url": "http://45.228.234.62:8000/play/a03b/index.m3u8",
@@ -1108,7 +620,23 @@
             "notWebReady": true
           },
           "name": "FHD",
-          "description": "HV:45"
+          "description": "HV:45 · Unverified"
+        },
+        {
+          "url": "http://186.33.57.100:8000/play/a1ax/index.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "FHD",
+          "description": "HV:186 · Unverified"
+        },
+        {
+          "url": "http://181.78.106.127:5000/play/a0ps/index.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "FHD",
+          "description": "HV:181 · Unverified"
         }
       ]
     },
@@ -1276,84 +804,12 @@
       ],
       "streams": [
         {
-          "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischnlintl-lggb/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.coppa=0&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "Audio",
-          "description": "HV:CDN-UW2-PROD"
-        },
-        {
           "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
           "behaviorHints": {
             "notWebReady": true
           },
-          "name": "Audio",
-          "description": "HV:CDN-UE1-PROD"
-        },
-        {
-          "url": "https://jmp2.uk/plu-6870c97b759366af055fe371.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
           "name": "SD",
-          "description": "HV:JMP2"
-        },
-        {
-          "url": "https://jmp2.uk/plu-6627621d56fc840008e47c90.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:JMP2"
-        },
-        {
-          "url": "https://jmp2.uk/plu-6a43c8e19d516ba88f728627.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:JMP2"
-        },
-        {
-          "url": "https://jmp2.uk/plu-6870c9333ffa5e0c914e9205.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:JMP2"
-        },
-        {
-          "url": "https://jmp2.uk/plu-6a43ab7bfd93e35b5dadb67e.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:JMP2"
-        },
-        {
-          "url": "https://jmp2.uk/plu-6870c9ca759366af055fe891.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:JMP2"
-        },
-        {
-          "url": "https://jmp2.uk/stvp-ATBA2200008XN",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "Audio",
-          "description": "HV:JMP2"
-        },
-        {
-          "url": "https://jmp2.uk/stvp-CHBA22000080G",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "Audio",
-          "description": "HV:JMP2"
+          "description": "Web · HV:CDN-UE1-PROD"
         },
         {
           "url": "https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1362,14 +818,6 @@
           },
           "name": "SD",
           "description": "HV:JMP2"
-        },
-        {
-          "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelde-lgde/playlist.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "FHD",
-          "description": "HV:CDN-UW2-PROD"
         },
         {
           "url": "https://amg01444-amg01444c5-vidaa-us-8213.playouts.now.amagi.tv/playlist/amg01444-tennischannelfast-tennischanneldeutschland-vidaaus/playlist.m3u8?ads.dnt=REPLACEME&ads.app_bundle=REPLACEME&ads.brand_name=REPLACEME&ads.ifa=REPLACEME&ads.ifa_type=REPLACEME&ads.vauth=REPLACEME&ads.device_type=REPLACEME&ads.device_country=REPLACEME&ads.device_language=REPLACEME&ads.device_osv=REPLACEME&ads.app_name=REPLACEME&ads.app_store_url=REPLACEME&ads.us_privacy=REPLACEME&ads.gdpr=REPLACEME&ads.gdpr_consent=REPLACEME&ads.w=REPLACEME&ads.h=REPLACEME&ads.vidaa_ads_param=1190602996&ads.vidaa_ads_contentType=600007&ads.vidaa_ads_contentId=8701",
@@ -1386,6 +834,86 @@
           },
           "name": "FHD",
           "description": "HV:MUMBAI-EDGE"
+        },
+        {
+          "url": "https://s11host4.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config14/playlist.m3u8?ads.cdnhost=s11host4.localnow.api.cms.amdvids.com&ads.playbackid=7382296F-97F6-4450-B77B-8FE331FC04F6&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=7382296F-97F6-4450-B77B-8FE331FC04F6&ads.n4=content_name&ads.v4=Tennis%20Channel%202&ads.n21=device_model&ads.v21=&ads.n22=channel_language&ads.v22=en&ads.n23=h&ads.v23=1080&ads.n24=ifa_type&ads.v24=&ads.n25=app_version&ads.v25=0.0.0&ads.n26=cust_devicename&ads.v26=desktop_web&ads.n27=channel_brand_id&ads.v27=AMDB013498&ads.n28=content_custom_3_param&ads.v28=channel&ads.n29=channel_ext_id&ads.v29=&ads.n30=content_provider&ads.v30=the-tennis-channel&ads.n31=app_bundle&ads.v31=&ads.n32=dnt&ads.v32=&ads.n33=ip&ads.v33=187.14.239.54&ads.n34=channel_id&ads.v34=7382296F-97F6-4450-B77B-8FE331FC04F6&ads.n35=channel_genre&ads.v35=Sports&ads.n36=content_livestream&ads.v36=1&ads.n37=did&ads.v37=&ads.n38=content_custom_1_param&ads.v38=7382296F-97F6-4450-B77B-8FE331FC04F6&ads.n39=channel_corp&ads.v39=The%20Tennis%20Channel%20LLC&ads.n40=gpp_sid&ads.v40=&ads.n41=w&ads.v41=1920&ads.n42=device_make&ads.v42=&ads.n43=content_custom_2_param&ads.v43=AMDB013498&ads.n44=pos&ads.v44=midroll&ads.n45=channel_company_id&ads.v45=AMDP500547&ads.n46=network_name&ads.v46=the-tennis-channel&ads.n47=ua&ads.v47=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n48=app_name&ads.v48=&ads.n49=app_store_url&ads.v49=&ads.n50=device_type&ads.v50=&ads.n51=url&ads.v51=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n52=channel_name&ads.v52=Tennis%20Channel%202&ads.n53=us_privacy&ads.v53=1NYY&ads.n54=gpp&ads.v54=&ads.n55=channel_rating&ads.v55=TV-PG&ads.n56=channel_title&ads.v56=Tennis%20Channel%202&ads.n57=content_type&ads.v57=channel&ads.n58=content_producer_name&ads.v58=The%20Tennis%20Channel%20LLC",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:S11HOST4"
+        },
+        {
+          "url": "https://jmp2.uk/plu-6870c97b759366af055fe371.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:JMP2 · Unverified"
+        },
+        {
+          "url": "https://jmp2.uk/plu-6627621d56fc840008e47c90.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:JMP2 · Unverified"
+        },
+        {
+          "url": "https://jmp2.uk/plu-6a43c8e19d516ba88f728627.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:JMP2 · Unverified"
+        },
+        {
+          "url": "https://jmp2.uk/plu-6870c9333ffa5e0c914e9205.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:JMP2 · Unverified"
+        },
+        {
+          "url": "https://jmp2.uk/plu-6a43ab7bfd93e35b5dadb67e.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:JMP2 · Unverified"
+        },
+        {
+          "url": "https://jmp2.uk/plu-6870c9ca759366af055fe891.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:JMP2 · Unverified"
+        },
+        {
+          "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischnlintl-lggb/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.coppa=0&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "FHD",
+          "description": "HV:CDN-UW2-PROD · Unverified"
+        },
+        {
+          "url": "https://jmp2.uk/stvp-ATBA2200008XN",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:JMP2 · Unverified"
+        },
+        {
+          "url": "https://jmp2.uk/stvp-CHBA22000080G",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:JMP2 · Unverified"
         }
       ]
     }

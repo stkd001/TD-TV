@@ -1,20 +1,3 @@
 {
-  "streams": [
-    {
-      "url": "http://88.212.15.50/live/test_id_hevc_atktv/playlist.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "☀️ 1080P Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:88"
-    },
-    {
-      "url": "https://wbd.skandha.tv/Investigation_Discovery_India_HD/Investigation_Discovery_India_HD.isml/.mpd",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "☀️ SD Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:WBD"
-    }
-  ]
+  "streams": []
 }

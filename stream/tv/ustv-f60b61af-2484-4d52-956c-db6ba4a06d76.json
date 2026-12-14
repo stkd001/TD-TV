@@ -1,30 +1,6 @@
 {
   "streams": [
     {
-      "url": "https://tiger-hub.vercel.app@vodzong.mjunoon.tv:8087/streamtest/Animal-Planet-158-3/playlist.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "☀️ 1080P Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:VODZONG"
-    },
-    {
-      "url": "http://88.212.15.50/live/test_animal_planet_hd_hevc/playlist.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "☀️ 1080P Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:88"
-    },
-    {
-      "url": "http://45.167.1.138:8000/play/a05g",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "☀️ 1080P Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:45"
-    },
-    {
       "url": "http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
@@ -33,20 +9,44 @@
       "description": "🔴 LIVE • TD-TV\nHV:23"
     },
     {
+      "url": "https://tiger-hub.vercel.app@vodzong.mjunoon.tv:8087/streamtest/Animal-Planet-158-3/playlist.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "☀️ 1080P Sunroom",
+      "description": "🔴 LIVE • TD-TV\nHV:VODZONG · Unverified"
+    },
+    {
       "url": "http://181.119.215.61:8000/play/a0gq/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
       "name": "☀️ 1080P Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:181"
+      "description": "🔴 LIVE • TD-TV\nHV:181 · Unverified"
     },
     {
-      "url": "http://45.228.234.9:8000/play/a0gq/index.m3u8",
+      "url": "http://45.228.234.62:8000/play/a02z/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
       "name": "☀️ 1080P Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:45"
+      "description": "🔴 LIVE • TD-TV\nHV:45 · Unverified"
+    },
+    {
+      "url": "http://186.33.57.100:8000/play/a1w9/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "☀️ 1080P Sunroom",
+      "description": "🔴 LIVE • TD-TV\nHV:186 · Unverified"
+    },
+    {
+      "url": "http://181.78.106.127:5000/play/ca056/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "☀️ 1080P Sunroom",
+      "description": "🔴 LIVE • TD-TV\nHV:181 · Unverified"
     }
   ]
 }

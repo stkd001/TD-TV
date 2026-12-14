@@ -1,12 +1,12 @@
 {
   "streams": [
     {
-      "url": "https://iptvbd.live/metv1080/1080.m3u8",
+      "url": "http://173.225.32.123/KPRY-MeTV-2347/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
-      "name": "☀️ 720P Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:IPTVBD"
+      "name": "☀️ SD Sunroom",
+      "description": "🔴 LIVE • TD-TV\nHV:173"
     }
   ]
 }

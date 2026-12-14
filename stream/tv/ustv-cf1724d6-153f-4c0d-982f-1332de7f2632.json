@@ -1,36 +1,12 @@
 {
   "streams": [
     {
-      "url": "http://181.224.255.210:8001/play/a0oa/index.m3u8",
+      "url": "http://rezofoot.tv/TNT-HD/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
       "name": "☀️ 1080P Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:181"
-    },
-    {
-      "url": "http://181.78.79.131:8000/play/a0na",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "☀️ 1080P Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:181"
-    },
-    {
-      "url": "http://45.171.64.30:6060/play/a03i/index.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "☀️ 1080P Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:45"
-    },
-    {
-      "url": "http://205.235.6.29:8000/play/a104/index.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "☀️ 1080P Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:205"
+      "description": "🔴 LIVE • TD-TV\nHV:REZOFOOT"
     },
     {
       "url": "http://45.167.1.138:8000/play/a05w",
@@ -38,15 +14,39 @@
         "notWebReady": true
       },
       "name": "☀️ 1080P Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:45"
+      "description": "🔴 LIVE • TD-TV\nHV:45 · Unverified"
     },
     {
-      "url": "http://45.167.1.138:8000/play/a06g",
+      "url": "http://181.119.215.61:8000/play/a0hu/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
       "name": "☀️ 1080P Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:45"
+      "description": "🔴 LIVE • TD-TV\nHV:181 · Unverified"
+    },
+    {
+      "url": "http://45.228.234.62:8000/play/a05l/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "☀️ 1080P Sunroom",
+      "description": "🔴 LIVE • TD-TV\nHV:45 · Unverified"
+    },
+    {
+      "url": "http://181.78.106.127:5000/play/ca077/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "☀️ 1080P Sunroom",
+      "description": "🔴 LIVE • TD-TV\nHV:181 · Unverified"
+    },
+    {
+      "url": "http://45.167.1.138:8000/play/a01g",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "☀️ SD Sunroom",
+      "description": "🔴 LIVE • TD-TV\nHV:45 · Unverified"
     }
   ]
 }

@@ -6,7 +6,7 @@
         "notWebReady": true
       },
       "name": "☀️ 1080P Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:JMP2"
+      "description": "🔴 LIVE • TD-TV\nHV:JMP2 · Unverified"
     },
     {
       "url": "https://jmp2.uk/stvp-DEBD800001S4",
@@ -14,7 +14,7 @@
         "notWebReady": true
       },
       "name": "☀️ 1080P Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:JMP2"
+      "description": "🔴 LIVE • TD-TV\nHV:JMP2 · Unverified"
     },
     {
       "url": "https://jmp2.uk/stvp-GBBD8000016N",
@@ -22,7 +22,7 @@
         "notWebReady": true
       },
       "name": "☀️ 1080P Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:JMP2"
+      "description": "🔴 LIVE • TD-TV\nHV:JMP2 · Unverified"
     },
     {
       "url": "https://jmp2.uk/stvp-ATBD800001VA",
@@ -30,15 +30,7 @@
         "notWebReady": true
       },
       "name": "☀️ 1080P Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:JMP2"
-    },
-    {
-      "url": "http://88.212.15.50/live/test_cnn_pirma_news/playlist.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "☀️ 1080P Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:88"
+      "description": "🔴 LIVE • TD-TV\nHV:JMP2 · Unverified"
     },
     {
       "url": "http://31.43.191.125:8080/live/restream/restream/154946.ts",
@@ -46,7 +38,15 @@
         "notWebReady": true
       },
       "name": "☀️ 1080P Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:31"
+      "description": "🔴 LIVE • TD-TV\nHV:31 · Unverified"
+    },
+    {
+      "url": "http://31.43.191.125:8080/live/restream/restream/154948.ts",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "☀️ 1080P Sunroom",
+      "description": "🔴 LIVE • TD-TV\nHV:31 · Unverified"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "streams": [
     {
-      "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ion-tablo/playlist.m3u8",
+      "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionplus-tablo/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
@@ -9,36 +9,28 @@
       "description": "🔴 LIVE • TD-TV\nHV:CDN-UW2-PROD"
     },
     {
-      "url": "https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/65453f30085df200085883d8/master.m3u8?advertisingId=&appName=web&appVersion=9.1.2&deviceDNT=0&deviceId=0c76b6e4-df80-4a4a-94c4-ffa142215600&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0&sid=7e28df58-a774-4119-a6c0-89517d544d06&userId=&serverSideAds=true",
+      "url": "https://s11host3.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config14/playlist.m3u8?ads.cdnhost=s11host3.localnow.api.cms.amdvids.com&ads.playbackid=DFA77213-D191-4A0D-993A-54AB336FB0C3&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=DFA77213-D191-4A0D-993A-54AB336FB0C3&ads.n4=content_name&ads.v4=ION%20Television&ads.n21=channel_rating&ads.v21=TV-PG&ads.n22=app_version&ads.v22=0.0.0&ads.n23=gpp_sid&ads.v23=&ads.n24=did&ads.v24=&ads.n25=channel_name&ads.v25=ION%20Television&ads.n26=app_bundle&ads.v26=&ads.n27=channel_company_id&ads.v27=AMDP500574&ads.n28=dnt&ads.v28=&ads.n29=content_livestream&ads.v29=1&ads.n30=content_producer_name&ads.v30=ION%20Media%20Networks&ads.n31=channel_ext_id&ads.v31=&ads.n32=device_make&ads.v32=&ads.n33=content_custom_2_param&ads.v33=AMDB013702&ads.n34=device_type&ads.v34=&ads.n35=content_provider&ads.v35=ion-television&ads.n36=ua&ads.v36=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n37=pos&ads.v37=midroll&ads.n38=app_store_url&ads.v38=&ads.n39=app_name&ads.v39=&ads.n40=content_type&ads.v40=channel&ads.n41=gpp&ads.v41=&ads.n42=device_model&ads.v42=&ads.n43=channel_genre&ads.v43=Entertainment&ads.n44=content_custom_1_param&ads.v44=DFA77213-D191-4A0D-993A-54AB336FB0C3&ads.n45=h&ads.v45=1080&ads.n46=url&ads.v46=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n47=ifa_type&ads.v47=&ads.n48=channel_title&ads.v48=ION%20Television&ads.n49=channel_id&ads.v49=DFA77213-D191-4A0D-993A-54AB336FB0C3&ads.n50=channel_language&ads.v50=en&ads.n51=channel_corp&ads.v51=ION%20Media%20Networks&ads.n52=channel_brand_id&ads.v52=AMDB013702&ads.n53=cust_devicename&ads.v53=desktop_web&ads.n54=us_privacy&ads.v54=1NYY&ads.n55=network_name&ads.v55=ion-television&ads.n56=w&ads.v56=1920&ads.n57=content_custom_3_param&ads.v57=channel&ads.n58=ip&ads.v58=187.14.239.54",
       "behaviorHints": {
         "notWebReady": true
       },
-      "name": "☀️ 720P Sunroom",
-      "description": "🔴 LIVE • TD-TV\nPTV"
+      "name": "☀️ 1080P Sunroom",
+      "description": "🔴 LIVE • TD-TV\nHV:S11HOST3"
     },
     {
-      "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99951158/hls/playlist.m3u8?ads.xumo_channelId=99951158&ads._fw_ifa_type=&ads._fw_did=ff31765b-98f2-46bc-b8e5-969d5c61fc52&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=ScrippsION&ads.csid=xumo_web_ScrippsION_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=3766&ads.xumo_contentName=ScrippsION&ads.xumo_providerId=3766&ads.xumo_providerName=ScrippsION&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99951158&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=",
+      "url": "https://s11host3.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config14/playlist.m3u8?ads.cdnhost=s11host3.localnow.api.cms.amdvids.com&ads.playbackid=070DBBBE-4502-42F7-AC75-7F6B08D83FA5&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=070DBBBE-4502-42F7-AC75-7F6B08D83FA5&ads.n4=content_name&ads.v4=ION%20Plus&ads.n21=us_privacy&ads.v21=1NYY&ads.n22=device_type&ads.v22=&ads.n23=channel_title&ads.v23=ION%20Plus&ads.n24=device_model&ads.v24=&ads.n25=content_type&ads.v25=channel&ads.n26=gpp_sid&ads.v26=&ads.n27=channel_name&ads.v27=ION%20Plus&ads.n28=channel_ext_id&ads.v28=&ads.n29=content_producer_name&ads.v29=ION%20Media%20Networks&ads.n30=did&ads.v30=&ads.n31=pos&ads.v31=midroll&ads.n32=channel_language&ads.v32=en&ads.n33=channel_rating&ads.v33=TV-PG&ads.n34=device_make&ads.v34=&ads.n35=h&ads.v35=1080&ads.n36=channel_company_id&ads.v36=AMDP500574&ads.n37=gpp&ads.v37=&ads.n38=ifa_type&ads.v38=&ads.n39=channel_corp&ads.v39=ION%20Media%20Networks&ads.n40=channel_brand_id&ads.v40=AMDB013704&ads.n41=channel_genre&ads.v41=Drama&ads.n42=network_name&ads.v42=ion-plus&ads.n43=ip&ads.v43=187.14.239.54&ads.n44=channel_id&ads.v44=070DBBBE-4502-42F7-AC75-7F6B08D83FA5&ads.n45=content_custom_3_param&ads.v45=channel&ads.n46=w&ads.v46=1920&ads.n47=ua&ads.v47=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n48=app_version&ads.v48=0.0.0&ads.n49=app_store_url&ads.v49=&ads.n50=content_provider&ads.v50=ion-plus&ads.n51=cust_devicename&ads.v51=desktop_web&ads.n52=dnt&ads.v52=&ads.n53=content_custom_1_param&ads.v53=070DBBBE-4502-42F7-AC75-7F6B08D83FA5&ads.n54=content_custom_2_param&ads.v54=AMDB013704&ads.n55=content_livestream&ads.v55=1&ads.n56=url&ads.v56=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n57=app_name&ads.v57=&ads.n58=app_bundle&ads.v58=",
       "behaviorHints": {
         "notWebReady": true
       },
-      "name": "☀️ 720P Sunroom",
-      "description": "🔴 LIVE • TD-TV\nXM"
+      "name": "☀️ 1080P Sunroom",
+      "description": "🔴 LIVE • TD-TV\nHV:S11HOST3"
     },
     {
-      "url": "https://dbrb49pjoymg4.cloudfront.net/10001/9999614/hls/playlist.m3u8?ads.xumo_channelId=9999614&ads._fw_ifa_type=&ads._fw_did=7be529e1-3a55-446f-9444-2f26e732aada&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=IONPlus&ads.csid=xumo_web_IONPlus_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=3439&ads.xumo_contentName=IONPlus&ads.xumo_providerId=3439&ads.xumo_providerName=IONPlus&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=9999614&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=",
+      "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ion-tablo/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
-      "name": "☀️ 720P Sunroom",
-      "description": "🔴 LIVE • TD-TV\nXM"
-    },
-    {
-      "url": "https://live-manifest.production-public.tubi.io/live/2fd87230-572e-47ef-8bae-c282f99b174c/playlist.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "☀️ 720P Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:LIVE-MANIFES"
+      "name": "☀️ 1080P Sunroom",
+      "description": "🔴 LIVE • TD-TV\nHV:CDN-UW2-PROD · Unverified"
     },
     {
       "url": "http://23.237.104.106:8080/USA_ION/index.m3u8",
@@ -47,6 +39,14 @@
       },
       "name": "☀️ 720P Sunroom",
       "description": "🔴 LIVE • TD-TV\nHV:23"
+    },
+    {
+      "url": "https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/65453f30085df200085883d8/master.m3u8?advertisingId=&appName=web&appVersion=9.1.2&deviceDNT=0&deviceId=0c76b6e4-df80-4a4a-94c4-ffa142215600&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0&sid=7e28df58-a774-4119-a6c0-89517d544d06&userId=&serverSideAds=true",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "☀️ 720P Sunroom",
+      "description": "🔴 LIVE • TD-TV\nPTV · Unverified"
     }
   ]
 }

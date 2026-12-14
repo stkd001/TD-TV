@@ -6,7 +6,7 @@
         "notWebReady": true
       },
       "name": "☀️ 1080P Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:STREAM8"
+      "description": "🔴 LIVE • TD-TV\nHV:STREAM8 · Unverified"
     },
     {
       "url": "http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8",
@@ -14,7 +14,7 @@
         "notWebReady": true
       },
       "name": "☀️ 720P Sunroom",
-      "description": "🔴 LIVE • TD-TV\nMJE"
+      "description": "🔴 LIVE • TD-TV\nMJE · Unverified"
     },
     {
       "url": "https://stream8.cinerama.uz/1042/tracks-v1a1/mono.m3u8",
@@ -22,7 +22,7 @@
         "notWebReady": true
       },
       "name": "☀️ SD Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:STREAM8"
+      "description": "🔴 LIVE • TD-TV\nHV:STREAM8 · Unverified"
     }
   ]
 }
