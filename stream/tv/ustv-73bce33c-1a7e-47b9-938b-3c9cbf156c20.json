@@ -17,6 +17,22 @@
       "description": "🔴 LIVE • TD-TV\nHV:181 · Unverified"
     },
     {
+      "url": "http://176.65.153.40:6002/play/a013/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "☀️ 1080P Sunroom",
+      "description": "🔴 LIVE • TD-TV\nHV:176 · Unverified"
+    },
+    {
+      "url": "http://maxotts.maxdigitaltv.com/x-media/C119/master.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "☀️ 720P Sunroom",
+      "description": "🔴 LIVE • TD-TV\nHV:MAXOTTS · Unverified"
+    },
+    {
       "url": "http://45.132.87.69:8080/cartoon_network/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
@@ -31,22 +47,6 @@
       },
       "name": "☀️ SD Sunroom",
       "description": "🔴 LIVE • TD-TV\nHV:BL · Unverified"
-    },
-    {
-      "url": "http://38.190.100.202:8000/play/a085/index.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "☀️ SD Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:38 · Unverified"
-    },
-    {
-      "url": "http://181.224.255.210:8001/play/a0py/index.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "☀️ SD Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:181 · Unverified"
     }
   ]
 }

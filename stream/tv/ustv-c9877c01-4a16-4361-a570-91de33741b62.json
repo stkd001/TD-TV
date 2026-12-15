@@ -17,14 +17,6 @@
       "description": "🔴 LIVE • TD-TV\nHV:181 · Unverified"
     },
     {
-      "url": "http://168.228.44.241:9997/play/a06p/index.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "☀️ 1080P Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:168 · Unverified"
-    },
-    {
       "url": "http://38.190.100.202:8000/play/a04x/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
@@ -47,6 +39,14 @@
       },
       "name": "☀️ 1080P Sunroom",
       "description": "🔴 LIVE • TD-TV\nHV:181 · Unverified"
+    },
+    {
+      "url": "http://45.228.234.62:8000/play/a07q/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "☀️ 1080P Sunroom",
+      "description": "🔴 LIVE • TD-TV\nHV:45 · Unverified"
     }
   ]
 }

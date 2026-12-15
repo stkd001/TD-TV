@@ -151,6 +151,30 @@
           },
           "name": "SD",
           "description": "HV:181 · Unverified"
+        },
+        {
+          "url": "http://176.65.153.40:6002/play/a013/index.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "FHD",
+          "description": "HV:176 · Unverified"
+        },
+        {
+          "url": "https://bl.rutube.ru/livestream/d2119cfb95146b3983cf05c1fe35e66f/index.m3u8?s=SBAsUrxODR6nk6ktHKTpoQ&e=2090795468",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:BL · Unverified"
+        },
+        {
+          "url": "http://maxotts.maxdigitaltv.com/x-media/C119/master.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "HD",
+          "description": "HV:MAXOTTS · Unverified"
         }
       ]
     },
@@ -374,6 +398,31 @@
       ]
     },
     {
+      "id": "ustv-b25e9331-bc95-4e31-afaf-54301ff1d1dd",
+      "tvgId": "",
+      "name": "Disney XD",
+      "country": "USA",
+      "countryCode": "us",
+      "genre": "Kids",
+      "logo": "https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/disney-xd-us.png",
+      "time": null,
+      "type": "tv",
+      "poster": "https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/posters/usa/disney-xd-us.png",
+      "genres": [
+        "Kids"
+      ],
+      "streams": [
+        {
+          "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5MjgzNDQ3OTB9",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "HD",
+          "description": "HV:CHUNK"
+        }
+      ]
+    },
+    {
       "id": "ustv-d3b8fac9-8b97-485f-8592-853deacfe460",
       "tvgId": null,
       "name": "MeTV Toons",
@@ -487,14 +536,6 @@
       ],
       "streams": [
         {
-          "url": "https://jmp2.uk/plu-5ca673e0d0bd6c2689c94ce3.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:JMP2"
-        },
-        {
           "url": "https://jmp2.uk/plu-5f0d668b872e4400073acc68.m3u8",
           "behaviorHints": {
             "notWebReady": true
@@ -567,22 +608,6 @@
           "description": "HV:JMP2 · Unverified"
         },
         {
-          "url": "https://jmp2.uk/stvp-CHAJ700003CV",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:JMP2 · Unverified"
-        },
-        {
-          "url": "https://jmp2.uk/stvp-DEAJ700002N8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:JMP2 · Unverified"
-        },
-        {
           "url": "http://158.172.217.18:8000/play/a02w/index.m3u8",
           "behaviorHints": {
             "notWebReady": true
@@ -637,6 +662,38 @@
           },
           "name": "SD",
           "description": "HV:VUVUU-GEIL-M · Unverified"
+        },
+        {
+          "url": "http://maxotts.maxdigitaltv.com/x-media/C281/master.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:MAXOTTS · Unverified"
+        },
+        {
+          "url": "https://jmp2.uk/plu-5ca673e0d0bd6c2689c94ce3.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:JMP2 · Unverified"
+        },
+        {
+          "url": "https://jmp2.uk/stvp-CHAJ700003CV",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:JMP2 · Unverified"
+        },
+        {
+          "url": "https://jmp2.uk/stvp-DEAJ700002N8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:JMP2 · Unverified"
         }
       ]
     },
@@ -702,7 +759,7 @@
             "notWebReady": true
           },
           "name": "HD",
-          "description": "HV:LIVESTREAM"
+          "description": "HV:LIVESTREAM · Unverified"
         }
       ]
     }

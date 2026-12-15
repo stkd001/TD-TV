@@ -41,12 +41,12 @@
       "description": "🔴 LIVE • TD-TV\nHV:AENETWORKS · Unverified"
     },
     {
-      "url": "https://5ee29b66.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fSG9saWRheU1vdmllRmF2b3JpdGVzYnlMaWZldGltZV9ITFM/playlist.m3u8?ads.wurl_channel=999&ads.wurl_name=HolidayMovieFavoritesbyLifetime&ads.coppa=0&ads.psid=%7bADID%7d&ads.targetopt=%7bTARGETOPT%7d&ads.us_privacy=%7bUSPRIVACY%7d&ads.ifa_type=%7bIFATYPE%7d&ads.lmt=%7bLMT%7d&ads.app_bundle=%7bAPP_BUNDLE%7d&ads.app_name=%7bAPP_NAME%7d&ads.app_store_url=%7bAPP_STORE_URL%7d&ads.url=%7bDOMAIN%7d&ads.w=%7bWIDTH%7d&ads.h=%7bHEIGHT%7d&ads.device_make=%7bDEVICE_MAKE%7d&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6MzQ1NjY3OTAzMn0",
+      "url": "http://38.190.100.202:8000/play/a09i/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
       "name": "☀️ SD Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:5EE29B66 · Unverified"
+      "description": "🔴 LIVE • TD-TV\nHV:38 · Unverified"
     }
   ]
 }
