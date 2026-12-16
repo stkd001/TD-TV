@@ -147,14 +147,6 @@
           "description": "HV:205 · Unverified"
         },
         {
-          "url": "https://i.mjh.nz/.r/sky-hgtv.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:I · Unverified"
-        },
-        {
           "url": "http://38.190.100.202:8000/play/a061/index.m3u8",
           "behaviorHints": {
             "notWebReady": true
@@ -193,6 +185,14 @@
           },
           "name": "HD",
           "description": "HV:186 · Unverified"
+        },
+        {
+          "url": "https://i.mjh.nz/.r/sky-hgtv.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:I · Unverified"
         }
       ]
     },
@@ -339,6 +339,14 @@
           },
           "name": "SD",
           "description": "HV:TVSEN6 · Unverified"
+        },
+        {
+          "url": "https://bl.rutube.ru/livestream/4196566bc9c3b7b854074ad1a9a2db36/index.m3u8?s=mV0hdukRYCk66QY3QP9aXw&e=2097192830",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:BL · Unverified"
         }
       ]
     }

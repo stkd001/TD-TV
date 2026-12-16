@@ -41,12 +41,12 @@
       "description": "🔴 LIVE • TD-TV\nHV:186 · Unverified"
     },
     {
-      "url": "http://158.172.217.18:8000/play/a00n/index.m3u8",
+      "url": "http://4.30.180.36:8420/disneychannel/index.m3u8?token=test",
       "behaviorHints": {
         "notWebReady": true
       },
-      "name": "☀️ SD Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:158 · Unverified"
+      "name": "☀️ 720P Sunroom",
+      "description": "🔴 LIVE • TD-TV\nHV:4"
     }
   ]
 }

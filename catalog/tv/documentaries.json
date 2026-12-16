@@ -167,6 +167,14 @@
           },
           "name": "FHD",
           "description": "HV:181 · Unverified"
+        },
+        {
+          "url": "https://bl.rutube.ru/livestream/4004c8f6817b9ae1bd0d418905ae2b02/index.m3u8?s=aLK49m8-64FPaLjYBaLTuQ&e=2097192829",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:BL · Unverified"
         }
       ]
     },
@@ -388,6 +396,22 @@
           "description": "HV:S9HOST1"
         },
         {
+          "url": "https://jmp2.uk/plu-65819fc1b9adc4000813f37d.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:JMP2 · Unverified"
+        },
+        {
+          "url": "https://jmp2.uk/plu-69dd5d7bfcb9bf5e3063cb16.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:JMP2 · Unverified"
+        },
+        {
           "url": "http://45.167.1.138:8000/play/a03j",
           "behaviorHints": {
             "notWebReady": true
@@ -410,14 +434,6 @@
           },
           "name": "SD",
           "description": "HV:LIVE · Unverified"
-        },
-        {
-          "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/ldsAAAAAA-timeline-samsungau/playlist.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:CDN-UE1-PROD · Unverified"
         },
         {
           "url": "http://181.119.215.61:8000/play/a0jp/index.m3u8",
@@ -580,38 +596,6 @@
           "description": "HV:181 · Unverified"
         },
         {
-          "url": "https://amg00841-amg00841c7-rakuten-uk-2820.playouts.now.amagi.tv/playlist/amg00841-aeemeafast-historyhuntersrakuten-rakutenuk/playlist.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:AMG00841-AMG · Unverified"
-        },
-        {
-          "url": "https://amg00841-amg00841c7-rakuten-uk-2820.playouts.now.amagi.tv/playlist/amg00841-aeemeafast-historyhuntersrakuten-rakutenuk/playlist.m3u8?ads_amagi_channel_id=909&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=entertainment%2Chistory&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=51.89.194.151&ads_market=uk&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=12&ads_rtv_channel_name=history-hunters_uk&ads_rtv_content_id=5895&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=a03b937c-655a-484f-9057-97c807afb4ac&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:AMG00841-AMG · Unverified"
-        },
-        {
-          "url": "https://jmp2.uk/plu-65819fc1b9adc4000813f37d.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:JMP2 · Unverified"
-        },
-        {
-          "url": "https://jmp2.uk/plu-69dd5d7bfcb9bf5e3063cb16.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:JMP2 · Unverified"
-        },
-        {
           "url": "https://jmp2.uk/stvp-CA600001C3",
           "behaviorHints": {
             "notWebReady": true
@@ -626,6 +610,30 @@
           },
           "name": "SD",
           "description": "HV:JMP2 · Unverified"
+        },
+        {
+          "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/ldsAAAAAA-timeline-samsungau/playlist.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:CDN-UE1-PROD · Unverified"
+        },
+        {
+          "url": "https://amg00841-amg00841c7-rakuten-uk-2820.playouts.now.amagi.tv/playlist/amg00841-aeemeafast-historyhuntersrakuten-rakutenuk/playlist.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:AMG00841-AMG · Unverified"
+        },
+        {
+          "url": "https://amg00841-amg00841c7-rakuten-uk-2820.playouts.now.amagi.tv/playlist/amg00841-aeemeafast-historyhuntersrakuten-rakutenuk/playlist.m3u8?ads_amagi_channel_id=909&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=entertainment%2Chistory&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=51.89.194.151&ads_market=uk&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=12&ads_rtv_channel_name=history-hunters_uk&ads_rtv_content_id=5895&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=a03b937c-655a-484f-9057-97c807afb4ac&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:AMG00841-AMG · Unverified"
         },
         {
           "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-historyhit-lgfi/playlist.m3u8",
@@ -658,6 +666,31 @@
           },
           "name": "SD",
           "description": "HV:AMG01515-AMG · Unverified"
+        }
+      ]
+    },
+    {
+      "id": "ustv-f4a7124d-7a6e-4e2e-908a-10b51e7ecf4e",
+      "tvgId": "",
+      "name": "Investigation Discovery ",
+      "country": "USA",
+      "countryCode": "us",
+      "genre": "Documentaries",
+      "logo": "https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/investigation-discovery-us.png",
+      "time": null,
+      "type": "tv",
+      "poster": "https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/posters/usa/investigation-discovery-us.png",
+      "genres": [
+        "Documentaries"
+      ],
+      "streams": [
+        {
+          "url": "https://bl.rutube.ru/livestream/a91d58870b9a0d23b2309d020ac4b354/index.m3u8?s=s8mTdm-bXe_EPanpgFwHIA&e=2097192831",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:BL · Unverified"
         }
       ]
     },
@@ -715,6 +748,14 @@
           },
           "name": "SD",
           "description": "HV:181 · Unverified"
+        },
+        {
+          "url": "https://bl.rutube.ru/livestream/2619fc295c16585ef018041d88f14db0/index.m3u8?s=0q55rUvSTH7FOflWI4pcqQ&e=2097192831",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:BL · Unverified"
         }
       ]
     },

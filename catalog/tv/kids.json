@@ -219,6 +219,14 @@
       ],
       "streams": [
         {
+          "url": "http://4.30.180.36:8420/disneychannel/index.m3u8?token=test",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "HD",
+          "description": "HV:4"
+        },
+        {
           "url": "http://181.224.255.210:8001/play/a0oe/index.m3u8",
           "behaviorHints": {
             "notWebReady": true
@@ -257,14 +265,6 @@
           },
           "name": "SD",
           "description": "HV:91 · Unverified"
-        },
-        {
-          "url": "http://51.222.31.20:8000/play/a01o/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:51 · Unverified"
         },
         {
           "url": "http://92.83.151.161:8808/play/a05n/index.m3u8",
@@ -394,31 +394,6 @@
           },
           "name": "SD",
           "description": "HV:181 · Unverified"
-        }
-      ]
-    },
-    {
-      "id": "ustv-b25e9331-bc95-4e31-afaf-54301ff1d1dd",
-      "tvgId": "",
-      "name": "Disney XD",
-      "country": "USA",
-      "countryCode": "us",
-      "genre": "Kids",
-      "logo": "https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/disney-xd-us.png",
-      "time": null,
-      "type": "tv",
-      "poster": "https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/posters/usa/disney-xd-us.png",
-      "genres": [
-        "Kids"
-      ],
-      "streams": [
-        {
-          "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5MjgzNDQ3OTB9",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "HD",
-          "description": "HV:CHUNK"
         }
       ]
     },
@@ -584,6 +559,22 @@
           "description": "HV:JMP2 · Unverified"
         },
         {
+          "url": "https://jmp2.uk/plu-5f0d668b872e4400073acc68.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:JMP2 · Unverified"
+        },
+        {
+          "url": "https://jmp2.uk/plu-5ede448d3d50590007a4419e.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:JMP2 · Unverified"
+        },
+        {
           "url": "http://181.224.255.210:8001/play/a0ol/index.m3u8",
           "behaviorHints": {
             "notWebReady": true
@@ -648,36 +639,12 @@
           "description": "HV:VUVUU-GEIL-M · Unverified"
         },
         {
-          "url": "https://jmp2.uk/plu-5f0d668b872e4400073acc68.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:JMP2 · Unverified"
-        },
-        {
-          "url": "https://jmp2.uk/plu-5ede448d3d50590007a4419e.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:JMP2 · Unverified"
-        },
-        {
           "url": "https://jmp2.uk/stvp-ATAJ7000037N",
           "behaviorHints": {
             "notWebReady": true
           },
           "name": "SD",
           "description": "HV:JMP2 · Unverified"
-        },
-        {
-          "url": "http://maxotts.maxdigitaltv.com/x-media/C281/master.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:MAXOTTS · Unverified"
         },
         {
           "url": "https://jmp2.uk/stvp-CHAJ700003CV",
@@ -694,6 +661,14 @@
           },
           "name": "SD",
           "description": "HV:JMP2 · Unverified"
+        },
+        {
+          "url": "http://maxotts.maxdigitaltv.com/x-media/C281/master.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:MAXOTTS · Unverified"
         }
       ]
     },
