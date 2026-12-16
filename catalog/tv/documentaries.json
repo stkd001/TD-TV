@@ -388,22 +388,6 @@
           "description": "HV:S9HOST1"
         },
         {
-          "url": "https://jmp2.uk/plu-65819fc1b9adc4000813f37d.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:JMP2 · Unverified"
-        },
-        {
-          "url": "https://jmp2.uk/plu-69dd5d7bfcb9bf5e3063cb16.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:JMP2 · Unverified"
-        },
-        {
           "url": "http://45.167.1.138:8000/play/a03j",
           "behaviorHints": {
             "notWebReady": true
@@ -444,22 +428,6 @@
           "description": "HV:181 · Unverified"
         },
         {
-          "url": "https://jmp2.uk/stvp-CA600001C3",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:JMP2 · Unverified"
-        },
-        {
-          "url": "https://jmp2.uk/stvp-GBBA2200005ZA",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:JMP2 · Unverified"
-        },
-        {
           "url": "http://37.27.111.214:8080/live/27/hls.m3u8",
           "behaviorHints": {
             "notWebReady": true
@@ -490,14 +458,6 @@
           },
           "name": "SD",
           "description": "HV:SSAI · Unverified"
-        },
-        {
-          "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-historyhit-lgfi/playlist.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:CDN-UW2-PROD · Unverified"
         },
         {
           "url": "http://38.190.100.202:8000/play/a05v/index.m3u8",
@@ -620,6 +580,62 @@
           "description": "HV:181 · Unverified"
         },
         {
+          "url": "https://amg00841-amg00841c7-rakuten-uk-2820.playouts.now.amagi.tv/playlist/amg00841-aeemeafast-historyhuntersrakuten-rakutenuk/playlist.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:AMG00841-AMG · Unverified"
+        },
+        {
+          "url": "https://amg00841-amg00841c7-rakuten-uk-2820.playouts.now.amagi.tv/playlist/amg00841-aeemeafast-historyhuntersrakuten-rakutenuk/playlist.m3u8?ads_amagi_channel_id=909&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=entertainment%2Chistory&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=51.89.194.151&ads_market=uk&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=12&ads_rtv_channel_name=history-hunters_uk&ads_rtv_content_id=5895&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=a03b937c-655a-484f-9057-97c807afb4ac&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:AMG00841-AMG · Unverified"
+        },
+        {
+          "url": "https://jmp2.uk/plu-65819fc1b9adc4000813f37d.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:JMP2 · Unverified"
+        },
+        {
+          "url": "https://jmp2.uk/plu-69dd5d7bfcb9bf5e3063cb16.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:JMP2 · Unverified"
+        },
+        {
+          "url": "https://jmp2.uk/stvp-CA600001C3",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:JMP2 · Unverified"
+        },
+        {
+          "url": "https://jmp2.uk/stvp-GBBA2200005ZA",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:JMP2 · Unverified"
+        },
+        {
+          "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-historyhit-lgfi/playlist.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:CDN-UW2-PROD · Unverified"
+        },
+        {
           "url": "http://maxotts.maxdigitaltv.com/x-media/C202/master.m3u8",
           "behaviorHints": {
             "notWebReady": true
@@ -634,14 +650,6 @@
           },
           "name": "SD",
           "description": "HV:LDS-TIMELINE · Unverified"
-        },
-        {
-          "url": "https://amg00841-amg00841c7-rakuten-uk-2820.playouts.now.amagi.tv/playlist/amg00841-aeemeafast-historyhuntersrakuten-rakutenuk/playlist.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:AMG00841-AMG · Unverified"
         },
         {
           "url": "https://amg01515-amg01515c89-amgplt0023.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg01515-amg01515c89-amgplt0023/playlist.m3u8",
@@ -772,7 +780,7 @@
             "notWebReady": true
           },
           "name": "SD",
-          "description": "HV:JMP2 · Unverified"
+          "description": "HV:JMP2"
         }
       ]
     }

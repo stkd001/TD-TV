@@ -1,12 +1,12 @@
 {
   "streams": [
     {
-      "url": "http://maxotts.maxdigitaltv.com/x-media/C88/master.m3u8",
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/tlc/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
-      "name": "☀️ SD Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:MAXOTTS · Unverified"
+      "name": "☀️ 1080P Sunroom",
+      "description": "🔴 LIVE • TD-TV\nHV:EDGE01"
     },
     {
       "url": "http://45.167.1.138:8000/play/a03k",

@@ -536,20 +536,12 @@
       ],
       "streams": [
         {
-          "url": "https://jmp2.uk/plu-5f0d668b872e4400073acc68.m3u8",
+          "url": "https://jmp2.uk/plu-5ca673e0d0bd6c2689c94ce3.m3u8",
           "behaviorHints": {
             "notWebReady": true
           },
           "name": "SD",
-          "description": "HV:JMP2 · Unverified"
-        },
-        {
-          "url": "https://jmp2.uk/plu-5ede448d3d50590007a4419e.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:JMP2 · Unverified"
+          "description": "HV:JMP2"
         },
         {
           "url": "https://jmp2.uk/plu-67f3eb800a1beb98767ca748.m3u8",
@@ -598,14 +590,6 @@
           },
           "name": "FHD",
           "description": "HV:181 · Unverified"
-        },
-        {
-          "url": "https://jmp2.uk/stvp-ATAJ7000037N",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:JMP2 · Unverified"
         },
         {
           "url": "http://158.172.217.18:8000/play/a02w/index.m3u8",
@@ -664,20 +648,36 @@
           "description": "HV:VUVUU-GEIL-M · Unverified"
         },
         {
+          "url": "https://jmp2.uk/plu-5f0d668b872e4400073acc68.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:JMP2 · Unverified"
+        },
+        {
+          "url": "https://jmp2.uk/plu-5ede448d3d50590007a4419e.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:JMP2 · Unverified"
+        },
+        {
+          "url": "https://jmp2.uk/stvp-ATAJ7000037N",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:JMP2 · Unverified"
+        },
+        {
           "url": "http://maxotts.maxdigitaltv.com/x-media/C281/master.m3u8",
           "behaviorHints": {
             "notWebReady": true
           },
           "name": "SD",
           "description": "HV:MAXOTTS · Unverified"
-        },
-        {
-          "url": "https://jmp2.uk/plu-5ca673e0d0bd6c2689c94ce3.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:JMP2 · Unverified"
         },
         {
           "url": "https://jmp2.uk/stvp-CHAJ700003CV",
@@ -759,7 +759,7 @@
             "notWebReady": true
           },
           "name": "HD",
-          "description": "HV:LIVESTREAM · Unverified"
+          "description": "HV:LIVESTREAM"
         }
       ]
     }
