@@ -248,6 +248,14 @@
           "description": "HV:D3PXO1QCGZXT · Unverified"
         },
         {
+          "url": "https://d3pxo1qcgzxtxs.cloudfront.net/10005/99951298/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951298&ads.xumo_streamId=99951298&ads.channelId=99951298&ads.channelName=amcbbcnews_us&ads.csid=xumo_web_AMCBBCNews_ssai&ads._fw_coppa=0&ads._fw_content_genre=News,N,DN,Local,LocalNews,News-Local&ads.xumo_contentId=4023&ads.xumo_contentName=AMCBBCNews&ads.xumo_providerId=4023&ads.xumo_providerName=AMCBBCNews&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=:9ccbc79a-08a2-4d76-b57f-e1703bf2fe37&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceType=3-Connected_TV&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_ifa_type=",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:D3PXO1QCGZXT · Unverified"
+        },
+        {
           "url": "https://b638a299.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQkJDTmV3c19ITFM/playlist.m3u8?ads.wurl_channel=1655&ads.wurl_name=BBCNews&ads.coppa=0&ads.psid=%7bADID%7d&ads.targetopt=%7bTARGETOPT%7d&ads.us_privacy=%7bUSPRIVACY%7d&ads.ifa_type=%7bIFATYPE%7d&ads.lmt=%7bLMT%7d&ads.app_bundle=%7bAPP_BUNDLE%7d&ads.app_name=%7bAPP_NAME%7d&ads.app_store_url=%7bAPP_STORE_URL%7d&ads.url=%7bDOMAIN%7d&ads.w=%7bWIDTH%7d&ads.h=%7bHEIGHT%7d&ads.device_make=%7bDEVICE_MAKE%7d&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6NDE5MjUxMjY1NX0",
           "behaviorHints": {
             "notWebReady": true
@@ -295,14 +303,6 @@
           },
           "name": "FHD",
           "description": "HV:23"
-        },
-        {
-          "url": "https://bloomberg.com/media-manifest/streams/us-event.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "HD",
-          "description": "HV:BLOOMBERG"
         },
         {
           "url": "https://s2host5.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config3/BTVpUSLN0324/index.m3u8?ads.cdnhost=s2host5.localnow.api.cms.amdvids.com&ads.playbackid=3FDD9DC4-FD7D-40EE-A5FC-7685A0CE122A&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=3FDD9DC4-FD7D-40EE-A5FC-7685A0CE122A&ads.n4=content_name&ads.v4=EPG%20%7C%20Bloomberg%20TV+&ads.n21=h&ads.v21=1080&ads.n22=content_custom_3_param&ads.v22=channel&ads.n23=channel_title&ads.v23=EPG%20%20Bloomberg%20TV+&ads.n24=ifa_type&ads.v24=&ads.n25=app_name&ads.v25=&ads.n26=content_custom_1_param&ads.v26=3FDD9DC4-FD7D-40EE-A5FC-7685A0CE122A&ads.n27=channel_genre&ads.v27=News&ads.n28=network_name&ads.v28=bloomberg-tv&ads.n29=url&ads.v29=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n30=channel_name&ads.v30=EPG%20%20Bloomberg%20TV+&ads.n31=device_make&ads.v31=&ads.n32=pos&ads.v32=midroll&ads.n33=device_model&ads.v33=&ads.n34=did&ads.v34=&ads.n35=content_type&ads.v35=channel&ads.n36=content_producer_name&ads.v36=Bloomberg%20LP&ads.n37=us_privacy&ads.v37=1NYY&ads.n38=channel_ext_id&ads.v38=64a5746ac260a556f90c1bfc&ads.n39=channel_corp&ads.v39=Bloomberg%20LP&ads.n40=gpp&ads.v40=&ads.n41=device_type&ads.v41=&ads.n42=channel_company_id&ads.v42=AMDP500129&ads.n43=w&ads.v43=1920&ads.n44=ip&ads.v44=187.14.239.54&ads.n45=ua&ads.v45=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n46=content_livestream&ads.v46=1&ads.n47=content_provider&ads.v47=bloomberg-tv&ads.n48=channel_language&ads.v48=en&ads.n49=dnt&ads.v49=&ads.n50=channel_id&ads.v50=3FDD9DC4-FD7D-40EE-A5FC-7685A0CE122A&ads.n51=channel_rating&ads.v51=TV-PG&ads.n52=content_custom_2_param&ads.v52=AMDB012010&ads.n53=channel_brand_id&ads.v53=AMDB012010&ads.n54=app_store_url&ads.v54=&ads.n55=app_version&ads.v55=0.0.0&ads.n56=app_bundle&ads.v56=&ads.n57=cust_devicename&ads.v57=desktop_web&ads.n58=gpp_sid&ads.v58=",
@@ -609,6 +609,22 @@
           "description": "HV:DBRB49PJOYMG · Unverified"
         },
         {
+          "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99951533/hls/index.m3u8?includeAssetTags=true&ads.xumo_channelId=99951533&ads.xumo_streamId=99951533&ads.channelId=99951533&ads.channelName=Bloomberg&ads.caid=Bloomberg&ads.csid=xumo_web_Bloomberg_ssai&ads.genre=News,N&ads._fw_content_genre=News,N&ads._fw_coppa=0&ads.xumo_contentId=39&ads.xumo_contentName=Bloomberg&ads.xumo_providerId=39&ads.xumo_providerName=Bloomberg&ads.asnw=&ads.xumo_channelName=Bloomberg&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=30739b4f-c1b3-4d18-8fca-9c9cf84476c1&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "FHD",
+          "description": "HV:DBRB49PJOYMG · Unverified"
+        },
+        {
+          "url": "https://bloomberg.com/media-manifest/streams/us-event.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "HD",
+          "description": "HV:BLOOMBERG · Unverified"
+        },
+        {
           "url": "https://jmp2.uk/plex-697140a85d851f5e69414688-61d73ab0a7b7c7f703418516.m3u8",
           "behaviorHints": {
             "notWebReady": true
@@ -771,6 +787,14 @@
           "description": "HV:JMP2 · Unverified"
         },
         {
+          "url": "http://85.117.61.84/cnnturk/index.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "FHD",
+          "description": "HV:85 · Unverified"
+        },
+        {
           "url": "https://amg01448-samsungin-cnnnow-samsungin-4npqg.amagi.tv/playlist/amg01448-samsungin-cnnnow-samsungin/playlist.m3u8?wowzasessionid=@iprtlk",
           "behaviorHints": {
             "notWebReady": true
@@ -865,14 +889,6 @@
           },
           "name": "HD",
           "description": "HV:DBRB49PJOYMG · Unverified"
-        },
-        {
-          "url": "http://primep2.tv:826/live/SourPatchKid/nlnE4DVQUs/102155.ts",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "HD",
-          "description": "HV:PRIMEP2 · Unverified"
         },
         {
           "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99951387/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951387&ads.xumo_streamId=99951387&ads.channelId=99951387&ads.channelName=WBDCNNOriginals&ads.caid=WBDCNNOriginals&ads.csid=xumo_web_WBDCNNOriginals_ssai&ads.genre=Entertainment&ads._fw_content_genre=Entertainment&ads._fw_coppa=0&ads.xumo_contentId=4194&ads.xumo_contentName=WBDCNNOriginals&ads.xumo_providerId=4194&ads.xumo_providerName=WBDCNNOriginals&ads.asnw=&ads.xumo_channelName=WBDCNNOriginals&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=a77ceb3c-69fe-43fc-ba35-dee3adfe2440&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo",
@@ -995,6 +1011,54 @@
           "description": "HV:DBRB49PJOYMG · Unverified"
         },
         {
+          "url": "http://primep2.tv:826/live/SourPatchKid/nlnE4DVQUs/105877.ts",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "HD",
+          "description": "HV:PRIMEP2 · Unverified"
+        },
+        {
+          "url": "http://maxotts.maxdigitaltv.com/x-media/C241/master.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "FHD",
+          "description": "HV:MAXOTTS · Unverified"
+        },
+        {
+          "url": "https://amg01918-cnnus-amg01918c1-firetv-us-10200.playouts.now.amagi.tv/playlist.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "HD",
+          "description": "HV:AMG01918-CNN · Unverified"
+        },
+        {
+          "url": "http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B7:2C:3B&stream=855337&extension=ts",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "HD",
+          "description": "HV:ME · Unverified"
+        },
+        {
+          "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99951387/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951387&ads.xumo_streamId=99951387&ads.channelId=99951387&ads.channelName=WBDCNNOriginals&ads.caid=WBDCNNOriginals&ads.csid=xumo_web_WBDCNNOriginals_ssai&ads.genre=Entertainment&ads._fw_content_genre=Entertainment&ads._fw_coppa=0&ads.xumo_contentId=4194&ads.xumo_contentName=WBDCNNOriginals&ads.xumo_providerId=4194&ads.xumo_providerName=WBDCNNOriginals&ads.asnw=&ads.xumo_channelName=WBDCNNOriginals&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=d83096aa-d83b-444b-b84a-88961578c334&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "HD",
+          "description": "HV:DBRB49PJOYMG · Unverified"
+        },
+        {
+          "url": "http://primep2.tv:826/live/SourPatchKid/nlnE4DVQUs/102155.ts",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "HD",
+          "description": "HV:PRIMEP2 · Unverified"
+        },
+        {
           "url": "https://s9host5.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config12/playlist.m3u8?ads.cdnhost=s9host5.localnow.api.cms.amdvids.com&ads.playbackid=68FD35EB-A041-40A4-8CB7-10123FC535FE&ads.n1=rule_id&ads.v1=31E67C91-301F-4DA0-997C-55E852CBE4CB-1752176430&ads.n3=qp_content_id&ads.v3=68FD35EB-A041-40A4-8CB7-10123FC535FE&ads.n4=content_name&ads.v4=CNN%20Headlines&ads.n21=ifa_type&ads.v21=&ads.n22=device_model&ads.v22=&ads.n23=app_version&ads.v23=0.0.0&ads.n24=cust_devicename&ads.v24=desktop_web&ads.n25=channel_rating&ads.v25=TV-PG&ads.n26=channel_id&ads.v26=68FD35EB-A041-40A4-8CB7-10123FC535FE&ads.n27=channel_title&ads.v27=CNN%20Headlines&ads.n28=content_producer_name&ads.v28=Warner%20Brothers%20Discovery&ads.n29=ua&ads.v29=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n30=w&ads.v30=1920&ads.n31=gpp&ads.v31=&ads.n32=content_custom_1_param&ads.v32=68FD35EB-A041-40A4-8CB7-10123FC535FE&ads.n33=us_privacy&ads.v33=1YNY&ads.n34=device_type&ads.v34=&ads.n35=device_make&ads.v35=&ads.n36=app_name&ads.v36=&ads.n37=channel_ext_id&ads.v37=&ads.n38=content_custom_2_param&ads.v38=AMDB013569&ads.n39=ip&ads.v39=187.14.239.54&ads.n40=channel_corp&ads.v40=Warner%20Brothers%20Discovery&ads.n41=dnt&ads.v41=&ads.n42=content_livestream&ads.v42=1&ads.n43=channel_brand_id&ads.v43=AMDB013569&ads.n44=url&ads.v44=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n45=h&ads.v45=1080&ads.n46=content_type&ads.v46=channel&ads.n47=app_store_url&ads.v47=&ads.n48=content_provider&ads.v48=cnn-headlines&ads.n49=network_name&ads.v49=cnn-headlines&ads.n50=channel_name&ads.v50=CNN%20Headlines&ads.n51=pos&ads.v51=midroll&ads.n52=gpp_sid&ads.v52=&ads.n53=did&ads.v53=&ads.n54=channel_company_id&ads.v54=AMDP500559&ads.n55=channel_genre&ads.v55=News&ads.n56=channel_language&ads.v56=en&ads.n57=app_bundle&ads.v57=&ads.n58=content_custom_3_param&ads.v58=channel",
           "behaviorHints": {
             "notWebReady": true
@@ -1027,22 +1091,6 @@
           "description": "HV:AMG01918-CNN · Unverified"
         },
         {
-          "url": "http://primep2.tv:826/live/SourPatchKid/nlnE4DVQUs/105877.ts",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "HD",
-          "description": "HV:PRIMEP2 · Unverified"
-        },
-        {
-          "url": "http://maxotts.maxdigitaltv.com/x-media/C241/master.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "FHD",
-          "description": "HV:MAXOTTS · Unverified"
-        },
-        {
           "url": "https://amg01448-samsungin-cnnnow-samsungin-4npqg.amagi.tv/playlist/amg01448-samsungin-cnnnow-samsungin/playlist.m3u8",
           "behaviorHints": {
             "notWebReady": true
@@ -1052,14 +1100,6 @@
         },
         {
           "url": "https://amg01918-cnnus-amg01918c2-firetv-us-10323.playouts.now.amagi.tv/playlist.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "HD",
-          "description": "HV:AMG01918-CNN · Unverified"
-        },
-        {
-          "url": "https://amg01918-cnnus-amg01918c1-firetv-us-10200.playouts.now.amagi.tv/playlist.m3u8",
           "behaviorHints": {
             "notWebReady": true
           },
@@ -1292,6 +1332,14 @@
           "description": "HV:DBRB49PJOYMG · Unverified"
         },
         {
+          "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99951559/hls/playlist.m3u8?ads.xumo_channelId=99951559&ads.xumo_streamId=99951559&ads.channelId=99951559&ads.channelName=LawCrimeCourtTV_us&ads.xumo_channelName=LawCrimeCourtTV&ads.caid=LawCrimeCourtTV&ads.csid=xumo_web_LawCrimeCourtTV_ssai&ads.genre=Documentary,Crime,DO,Entertainment,GV,SM,News,Reality-TV,N,DN,OP,IAB11,IAB12,IAB14&ads._fw_content_genre=Documentary,Crime,DO,Entertainment,GV,SM,News,Reality-TV,N,DN,OP,IAB11,IAB12,IAB14&ads._fw_coppa=0&ads.xumo_contentId=4458&ads.xumo_contentName=LawCrimeCourtTV&ads.xumo_providerId=4458&ads.xumo_providerName=LawCrimeCourtTV&ads._fw_ifa_type=&ads._fw_did=ca007e8f-8bb7-4b3d-86b9-9d0a48033da9&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:DBRB49PJOYMG · Unverified"
+        },
+        {
           "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8",
           "behaviorHints": {
             "notWebReady": true
@@ -1355,6 +1403,14 @@
           },
           "name": "SD",
           "description": "HV:AKA-LIVE1050"
+        },
+        {
+          "url": "https://247wlive.foxweather.com/stream/index.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:247WLIVE"
         },
         {
           "url": "https://s11host2.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config13/index.m3u8?ads.cdnhost=s11host2.localnow.api.cms.amdvids.com&ads.playbackid=CAB0F794-ACFE-48BE-A0F9-C1598B82BD67&ads.n1=rule_id&ads.v1=CA34390D-452C-4830-B084-998E2DB1A079-1755113457&ads.n3=qp_content_id&ads.v3=CAB0F794-ACFE-48BE-A0F9-C1598B82BD67&ads.n4=content_name&ads.v4=FOX%20Weather&ads.n21=w&ads.v21=1920&ads.n22=channel_genre&ads.v22=News&ads.n23=gpp&ads.v23=&ads.n24=channel_id&ads.v24=CAB0F794-ACFE-48BE-A0F9-C1598B82BD67&ads.n25=device_make&ads.v25=&ads.n26=channel_rating&ads.v26=TV-PG&ads.n27=channel_corp&ads.v27=Fox%20News%20Network&ads.n28=ifa_type&ads.v28=&ads.n29=network_name&ads.v29=fox-weather&ads.n30=content_custom_2_param&ads.v30=AMDB013654&ads.n31=ip&ads.v31=187.14.239.54&ads.n32=channel_title&ads.v32=FOX%20Weather&ads.n33=device_model&ads.v33=&ads.n34=url&ads.v34=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n35=content_custom_3_param&ads.v35=channel&ads.n36=us_privacy&ads.v36=1YNY&ads.n37=pos&ads.v37=midroll&ads.n38=app_version&ads.v38=0.0.0&ads.n39=channel_language&ads.v39=en&ads.n40=content_custom_1_param&ads.v40=CAB0F794-ACFE-48BE-A0F9-C1598B82BD67&ads.n41=cust_devicename&ads.v41=desktop_web&ads.n42=content_type&ads.v42=channel&ads.n43=channel_ext_id&ads.v43=&ads.n44=h&ads.v44=1080&ads.n45=dnt&ads.v45=&ads.n46=content_livestream&ads.v46=1&ads.n47=device_type&ads.v47=&ads.n48=app_bundle&ads.v48=&ads.n49=ua&ads.v49=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n50=did&ads.v50=&ads.n51=content_producer_name&ads.v51=Fox%20News%20Network&ads.n52=app_store_url&ads.v52=&ads.n53=channel_brand_id&ads.v53=AMDB013654&ads.n54=gpp_sid&ads.v54=&ads.n55=channel_company_id&ads.v55=AMDP500565&ads.n56=channel_name&ads.v56=FOX%20Weather&ads.n57=content_provider&ads.v57=fox-weather&ads.n58=app_name&ads.v58=",
@@ -1525,12 +1581,12 @@
           "description": "HV:DBRB49PJOYMG · Unverified"
         },
         {
-          "url": "https://247wlive.foxweather.com/stream/index.m3u8",
+          "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99991694/hls/playlist.m3u8?ads.xumo_channelId=99991694&ads._fw_ifa_type=&ads._fw_did=55792128-7b69-4678-be5b-4520ac1170f7&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=516429&ads.afid=436342382&ads.caid=FoxWeather&ads.csid=xumo_web_FoxWeather_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_rating=&ads.xumo_contentId=3440&ads.xumo_contentName=FoxWeather&ads.xumo_providerId=3440&ads.xumo_providerName=FoxWeather&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991694&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=",
           "behaviorHints": {
             "notWebReady": true
           },
           "name": "SD",
-          "description": "HV:247WLIVE · Unverified"
+          "description": "HV:DBRB49PJOYMG · Unverified"
         },
         {
           "url": "https://amg00488-foxdigital-fox35orlandowofl-vizious-i7zzw.amagi.tv/playlist/amg00488-foxdigital-fox35orlandowofl-vizious/playlist.m3u8",
@@ -1671,14 +1727,6 @@
           "description": "HV:JMP2 · Unverified"
         },
         {
-          "url": "https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-6abd4743e1b65dffbc995e44.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "Audio",
-          "description": "HV:JMP2 · Unverified"
-        },
-        {
           "url": "https://jmp2.uk/plex-6430aa45fc3be5947780904e-6abd4743e1b65dffbc995e44.m3u8",
           "behaviorHints": {
             "notWebReady": true
@@ -1695,7 +1743,7 @@
           "description": "HV:JMP2 · Unverified"
         },
         {
-          "url": "https://amg00217-newsmax-amg00217c3-lg-us-4270.playouts.now.amagi.tv/playlist/amg00217-newsmaxmediafast-newsmaxottall-lgus/playlist.m3u8",
+          "url": "https://amg00217-newsmax-amg00217c2-zeasn-us-2412.playouts.now.amagi.tv/playlist/amg00217-newsmaxmediafast-newsmaxn1-zeasnus/playlist.m3u8?tag_id=104071&app_name=Whale+TV%2B&app_store=Browser&ic=IAB1&url=&wtv_channel_id=0263&content_producer_name=Amagi_Newsmax_Newsmax&content_categories=IAB12%2CIAB12-1%2CIAB12-2%2CIAB12-3&content_custom_1_param=Amagi&content_custom_2_param=F%2CM&content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49&tv_language=&device_make=&tv_vendor=&brand_name=&device_model=&tv_model=&gdpr=1&gdpr_consent=&did=&ua=&ip=&dnt=&lmt=&coppa=0&us_privacy=1YNN&min_dur=5&max_dur=30&cb=&sid=&h=&w=&content_livestream=1&placement=1&ap=1&mute=0&skip=0&ads.gdpr=0",
           "behaviorHints": {
             "notWebReady": true
           },
@@ -1703,7 +1751,15 @@
           "description": "HV:AMG00217-NEW · Unverified"
         },
         {
-          "url": "https://amg00217-newsmax-amg00217c2-zeasn-us-2412.playouts.now.amagi.tv/playlist/amg00217-newsmaxmediafast-newsmaxn1-zeasnus/playlist.m3u8?tag_id=104071&app_name=Whale+TV%2B&app_store=Browser&ic=IAB1&url=&wtv_channel_id=0263&content_producer_name=Amagi_Newsmax_Newsmax&content_categories=IAB12%2CIAB12-1%2CIAB12-2%2CIAB12-3&content_custom_1_param=Amagi&content_custom_2_param=F%2CM&content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49&tv_language=&device_make=&tv_vendor=&brand_name=&device_model=&tv_model=&gdpr=1&gdpr_consent=&did=&ua=&ip=&dnt=&lmt=&coppa=0&us_privacy=1YNN&min_dur=5&max_dur=30&cb=&sid=&h=&w=&content_livestream=1&placement=1&ap=1&mute=0&skip=0&ads.gdpr=0",
+          "url": "https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-6abd4743e1b65dffbc995e44.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "Audio",
+          "description": "HV:JMP2 · Unverified"
+        },
+        {
+          "url": "https://amg00217-newsmax-amg00217c3-lg-us-4270.playouts.now.amagi.tv/playlist/amg00217-newsmaxmediafast-newsmaxottall-lgus/playlist.m3u8",
           "behaviorHints": {
             "notWebReady": true
           },
@@ -1784,14 +1840,6 @@
         "Sports"
       ],
       "streams": [
-        {
-          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:BEIN-XTRA-BE"
-        },
         {
           "url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5df975e2b27cf5000921c102/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
           "behaviorHints": {
@@ -1961,20 +2009,36 @@
           "description": "HV:DBRB49PJOYMG · Unverified"
         },
         {
-          "url": "https://bein-xtra-xumo.amagi.tv/hls/amagi_hls_data_beinAAAAA-bein-xtra-xumoA/CDN/master.m3u8?is_lat=[IS_LAT]&us_privacy=[CCPA_Value]",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:BEIN-XTRA-XU · Unverified"
-        },
-        {
           "url": "https://bein-beinxtrasports-firetv.amagi.tv/playlist.m3u8",
           "behaviorHints": {
             "notWebReady": true
           },
           "name": "SD",
           "description": "HV:BEIN-BEINXTR · Unverified"
+        },
+        {
+          "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99991387/hls/playlist.m3u8?ads.xumo_channelId=99991387&ads.xumo_streamId=99991387&ads.channelId=99991387&ads.channelName=beINSports_us&ads.xumo_channelName=beINSports&ads.caid=beINSports&ads.csid=xumo_web_beINSports_ssai&ads.genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_content_genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_coppa=0&ads.xumo_contentId=1832&ads.xumo_contentName=beINSports&ads.xumo_providerId=1832&ads.xumo_providerName=beINSports&ads._fw_ifa_type=&ads._fw_did=7262f5ad-0da2-4b30-82a7-aab5a300d583&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:DBRB49PJOYMG · Unverified"
+        },
+        {
+          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:BEIN-XTRA-BE · Unverified"
+        },
+        {
+          "url": "https://bein-xtra-xumo.amagi.tv/hls/amagi_hls_data_beinAAAAA-bein-xtra-xumoA/CDN/master.m3u8?is_lat=[IS_LAT]&us_privacy=[CCPA_Value]",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:BEIN-XTRA-XU · Unverified"
         },
         {
           "url": "https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8",
@@ -2032,7 +2096,7 @@
             "notWebReady": true
           },
           "name": "SD",
-          "description": "HV:AMD-MEDIATOR"
+          "description": "HV:AMD-MEDIATOR · Unverified"
         }
       ]
     },
@@ -2194,22 +2258,6 @@
           },
           "name": "FHD",
           "description": "HV:181 · Unverified"
-        },
-        {
-          "url": "https://tvsen5.aynaott.com/espn/index.m3u8?e=1784102528&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d701f3665e12964090ddd656a9a89c29",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:TVSEN5 · Unverified"
-        },
-        {
-          "url": "https://tvsen5.aynaott.com/espn/index.m3u8?e=1784102653&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=fbc560646ea38d9fce118fcd264926c5",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:TVSEN5 · Unverified"
         }
       ]
     },
@@ -2832,6 +2880,14 @@
           "description": "HV:AMC-RUSHBYAM"
         },
         {
+          "url": "https://amc-amcpresents-1-us.lg.wurl.tv/playlist.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:AMC-AMCPRESE"
+        },
+        {
           "url": "https://jmp2.uk/plu-682456eb31bbd3e002d8c06b.m3u8",
           "behaviorHints": {
             "notWebReady": true
@@ -3200,12 +3256,12 @@
           "description": "HV:D3PXO1QCGZXT · Unverified"
         },
         {
-          "url": "https://amc-amcpresents-1-us.lg.wurl.tv/playlist.m3u8",
+          "url": "https://d3pxo1qcgzxtxs.cloudfront.net/10005/99951377/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951377&ads.xumo_streamId=99951377&ads.channelId=99951377&ads.channelName=&ads.csid=xumo_web_AMCAMCThrillers_ssai&ads._fw_coppa=0&ads._fw_content_genre=&ads.xumo_contentId=4174&ads.xumo_contentName=AMCAMCThrillers&ads.xumo_providerId=4174&ads.xumo_providerName=AMCAMCThrillers&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=:a061a854-c525-4842-8a13-fd8bd2f98cd1&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceType=3-Connected_TV&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_ifa_type=",
           "behaviorHints": {
             "notWebReady": true
           },
           "name": "SD",
-          "description": "HV:AMC-AMCPRESE · Unverified"
+          "description": "HV:D3PXO1QCGZXT · Unverified"
         }
       ]
     },
@@ -3547,6 +3603,14 @@
         },
         {
           "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951242/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951242&ads.xumo_streamId=99951242&ads.channelId=99951242&ads.asnw=169843&ads.afid=380682251&ads.sfid=19194677&ads.csid=xumo_web_NBCUBravoVault_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3934&ads.xumo_contentName=NBCUBravoVault&ads.xumo_providerId=3934&ads.xumo_providerName=NBCUBravoVault&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=85e7f61c-3800-454e-a694-651bc0ab6410&ads._fw_vcid2=512116:85e7f61c-3800-454e-a694-651bc0ab6410&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:D4WHMVWM0RDV · Unverified"
+        },
+        {
+          "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951242/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951242&ads.xumo_streamId=99951242&ads.channelId=99951242&ads.asnw=169843&ads.afid=380682251&ads.sfid=19194677&ads.csid=xumo_web_NBCUBravoVault_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3934&ads.xumo_contentName=NBCUBravoVault&ads.xumo_providerId=3934&ads.xumo_providerName=NBCUBravoVault&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=7b3317b4-e95c-465e-b002-9c8be0e8ba80&ads._fw_vcid2=512116:7b3317b4-e95c-465e-b002-9c8be0e8ba80&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
           "behaviorHints": {
             "notWebReady": true
           },
@@ -4001,14 +4065,6 @@
           "description": "HV:DBRB49PJOYMG"
         },
         {
-          "url": "https://wurlewscripps.global.transmit.live/hls/68b9b0338cacd6fc468c222c/v1/scripps_ion_1/vizio_us/latest/main/hls/playlist.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:WURLEWSCRIPP"
-        },
-        {
           "url": "https://dbrb49pjoymg4.cloudfront.net/10001/9999614/hls/playlist.m3u8?ads.xumo_channelId=9999614&ads._fw_ifa_type=[IFA_TYPE]&ads._fw_did=[IFA]&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads.asnw=&ads.caid=IONPlus&ads.csid=xumo_[PLATFORM]_IONPlus_ssai&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads.genre=Action,Drama,GD,GV,Entertainment&ads._fw_content_category=[IAB_content_category]&ads._fw_content_language=[content_language]&ads._fw_content_genre=Action,Drama,GD,GV,Entertainment&ads._fw_content_rating=[content_rating]&ads.xumo_contentId=3439&ads.xumo_contentName=IONPlus&ads.xumo_providerId=3439&ads.xumo_providerName=IONPlus&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads.channelId=9999614&ads.xumo_platform=[PLATFORM]&ads.site_id=[publica_site_id]&ads.appName=xumo&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]",
           "behaviorHints": {
             "notWebReady": true
@@ -4337,6 +4393,30 @@
           "description": "HV:DBRB49PJOYMG · Unverified"
         },
         {
+          "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99951158/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951158&ads.xumo_streamId=99951158&ads.channelId=99951158&ads.channelName=ScrippsION&ads.caid=ScrippsION&ads.csid=xumo_web_ScrippsION_ssai&ads.genre=Action,Drama,GD,GV,Entertainment&ads._fw_content_genre=Action,Drama,GD,GV,Entertainment&ads._fw_coppa=0&ads.xumo_contentId=3766&ads.xumo_contentName=ScrippsION&ads.xumo_providerId=3766&ads.xumo_providerName=ScrippsION&ads.asnw=&ads.xumo_channelName=ScrippsION&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=07eb9168-b97c-44f9-a7ba-2475e4b7121a&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:DBRB49PJOYMG · Unverified"
+        },
+        {
+          "url": "https://dbrb49pjoymg4.cloudfront.net/10001/9999614/hls/playlist.m3u8?ads.xumo_channelId=9999614&ads._fw_ifa_type=&ads._fw_did=940d5715-7c53-487d-9152-696f19b319b2&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=IONPlus&ads.csid=xumo_web_IONPlus_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=Action,Drama,GD,GV,Entertainment&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=Action,Drama,GD,GV,Entertainment&ads._fw_content_rating=&ads.xumo_contentId=3439&ads.xumo_contentName=IONPlus&ads.xumo_providerId=3439&ads.xumo_providerName=IONPlus&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=9999614&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:DBRB49PJOYMG · Unverified"
+        },
+        {
+          "url": "https://wurlewscripps.global.transmit.live/hls/68b9b0338cacd6fc468c222c/v1/scripps_ion_1/vizio_us/latest/main/hls/playlist.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:WURLEWSCRIPP · Unverified"
+        },
+        {
           "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionplus-tablo/playlist.m3u8",
           "behaviorHints": {
             "notWebReady": true
@@ -4442,22 +4522,6 @@
           "description": "HV:181 · Unverified"
         },
         {
-          "url": "https://amg00276-amg00276c28-vidaa-us-11223.playouts.now.amagi.tv/ts-us-w2-n1/playlist/amg00276-aetelevisionnetworksfast-lifetimemovieslovedrama-vidaaus/playlist.m3u8?ads.dnt=REPLACEME&ads.app_bundle=REPLACEME&ads.brand_name=REPLACEME&ads.ifa=REPLACEME&ads.ifa_type=REPLACEME&ads.vauth=REPLACEME&ads.device_type=REPLACEME&ads.device_country=REPLACEME&ads.device_language=REPLACEME&ads.device_osv=REPLACEME&ads.app_name=REPLACEME&ads.app_store_url=REPLACEME&ads.us_privacy=REPLACEME&ads.gdpr=REPLACEME&ads.gdpr_consent=REPLACEME&ads.w=REPLACEME&ads.h=REPLACEME&ads.vidaa_ads_param=1190602996&ads.vidaa_ads_contentType=600007&ads.vidaa_ads_contentId=10692",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:AMG00276-AMG · Unverified"
-        },
-        {
-          "url": "https://f76aa9ad.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/VmlkYWEtdXNfSG9saWRheU1vdmllRmF2b3JpdGVzYnlMaWZldGltZV9ITFM/playlist.m3u8?ads.wurl_channel=999&ads.wurl_name=HolidayMovieFavoritesbyLifetime&ads.coppa=0&ads.ifa=&ads.dnt=&ads.us_privacy=&ads.gdpr=&ads.gdpr_consent=&ads.app_name=&ads.app_bundle=&ads.app_store_url=&ads.ifa_type=&ads.custom=&ads.device_make=&ads.device_model=&ads.vidaa_ads_param=1190406319&ads.vauth=&ads.device_type=&ads.brand_name=&ads.device_osv=&ads.device_language=&ads.language=&ads.rating=&ads.ic=&ads.channel_name=&ads.content_producer_name=&ads.content_genre=&ads.client_section=&ads.vidaa_ads_contentType=600007&ads.vidaa_ads_contentId=10590",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:F76AA9AD · Unverified"
-        },
-        {
           "url": "https://5ee29b66.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fSG9saWRheU1vdmllRmF2b3JpdGVzYnlMaWZldGltZV9ITFM/playlist.m3u8?ads.wurl_channel=999&ads.wurl_name=HolidayMovieFavoritesbyLifetime&ads.coppa=0&ads.psid=%7bADID%7d&ads.targetopt=%7bTARGETOPT%7d&ads.us_privacy=%7bUSPRIVACY%7d&ads.ifa_type=%7bIFATYPE%7d&ads.lmt=%7bLMT%7d&ads.app_bundle=%7bAPP_BUNDLE%7d&ads.app_name=%7bAPP_NAME%7d&ads.app_store_url=%7bAPP_STORE_URL%7d&ads.url=%7bDOMAIN%7d&ads.w=%7bWIDTH%7d&ads.h=%7bHEIGHT%7d&ads.device_make=%7bDEVICE_MAKE%7d&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6MzQ1NjY3OTAzMn0",
           "behaviorHints": {
             "notWebReady": true
@@ -4472,6 +4536,22 @@
           },
           "name": "SD",
           "description": "HV:AMG26277-AMG · Unverified"
+        },
+        {
+          "url": "https://amg00276-amg00276c28-vidaa-us-11223.playouts.now.amagi.tv/ts-us-w2-n1/playlist/amg00276-aetelevisionnetworksfast-lifetimemovieslovedrama-vidaaus/playlist.m3u8?ads.dnt=REPLACEME&ads.app_bundle=REPLACEME&ads.brand_name=REPLACEME&ads.ifa=REPLACEME&ads.ifa_type=REPLACEME&ads.vauth=REPLACEME&ads.device_type=REPLACEME&ads.device_country=REPLACEME&ads.device_language=REPLACEME&ads.device_osv=REPLACEME&ads.app_name=REPLACEME&ads.app_store_url=REPLACEME&ads.us_privacy=REPLACEME&ads.gdpr=REPLACEME&ads.gdpr_consent=REPLACEME&ads.w=REPLACEME&ads.h=REPLACEME&ads.vidaa_ads_param=1190602996&ads.vidaa_ads_contentType=600007&ads.vidaa_ads_contentId=10692",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:AMG00276-AMG · Unverified"
+        },
+        {
+          "url": "https://f76aa9ad.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/VmlkYWEtdXNfSG9saWRheU1vdmllRmF2b3JpdGVzYnlMaWZldGltZV9ITFM/playlist.m3u8?ads.wurl_channel=999&ads.wurl_name=HolidayMovieFavoritesbyLifetime&ads.coppa=0&ads.ifa=&ads.dnt=&ads.us_privacy=&ads.gdpr=&ads.gdpr_consent=&ads.app_name=&ads.app_bundle=&ads.app_store_url=&ads.ifa_type=&ads.custom=&ads.device_make=&ads.device_model=&ads.vidaa_ads_param=1190406319&ads.vauth=&ads.device_type=&ads.brand_name=&ads.device_osv=&ads.device_language=&ads.language=&ads.rating=&ads.ic=&ads.channel_name=&ads.content_producer_name=&ads.content_genre=&ads.client_section=&ads.vidaa_ads_contentType=600007&ads.vidaa_ads_contentId=10590",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:F76AA9AD · Unverified"
         }
       ]
     },
@@ -4637,6 +4717,14 @@
         },
         {
           "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951466/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951466&ads.xumo_streamId=99951466&ads.channelId=99951466&ads.asnw=535279&ads.afid=440665815&ads.sfid=23858601&ads.csid=xumo_web_versantoxygentruecrimearchives_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=4300&ads.xumo_contentName=VersantOxygenTrueCrime&ads.xumo_providerId=4300&ads.xumo_providerName=VersantOxygenTrueCrime&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=cb28b4c3-e801-459b-a51c-931a9f603d18&ads._fw_vcid2=512116:cb28b4c3-e801-459b-a51c-931a9f603d18&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:D4WHMVWM0RDV · Unverified"
+        },
+        {
+          "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951466/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951466&ads.xumo_streamId=99951466&ads.channelId=99951466&ads.asnw=535279&ads.afid=440665815&ads.sfid=23858601&ads.csid=xumo_web_versantoxygentruecrimearchives_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=4300&ads.xumo_contentName=VersantOxygenTrueCrime&ads.xumo_providerId=4300&ads.xumo_providerName=VersantOxygenTrueCrime&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=4a38c2d8-737a-4993-b5b6-1d49caf2aa2b&ads._fw_vcid2=512116:4a38c2d8-737a-4993-b5b6-1d49caf2aa2b&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
           "behaviorHints": {
             "notWebReady": true
           },
@@ -4863,6 +4951,14 @@
         },
         {
           "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99991368/hls/playlist.m3u8?ads.xumo_channelId=99991368&ads._fw_ifa_type=&ads._fw_did=b745a724-4cbc-4da2-8ef6-774b87cf622f&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=ReelzChannelNEW&ads.csid=xumo_web_ReelzChannelNEW_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=Documentary,Crime,DO,Entertainment,GV,SM&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=Documentary,Crime,DO,Entertainment,GV,SM&ads._fw_content_rating=&ads.xumo_contentId=3893&ads.xumo_contentName=ReelzChannelNEW&ads.xumo_providerId=3893&ads.xumo_providerName=ReelzChannelNEW&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991368&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "FHD",
+          "description": "HV:DBRB49PJOYMG · Unverified"
+        },
+        {
+          "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99991368/hls/playlist.m3u8?ads.xumo_channelId=99991368&ads._fw_ifa_type=&ads._fw_did=b3fd6789-404d-4500-aaca-a85270d5f268&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=ReelzChannelNEW&ads.csid=xumo_web_ReelzChannelNEW_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=Documentary,Crime,DO,Entertainment,GV,SM&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=Documentary,Crime,DO,Entertainment,GV,SM&ads._fw_content_rating=&ads.xumo_contentId=3893&ads.xumo_contentName=ReelzChannelNEW&ads.xumo_providerId=3893&ads.xumo_providerName=ReelzChannelNEW&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991368&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=",
           "behaviorHints": {
             "notWebReady": true
           },
@@ -5317,14 +5413,6 @@
           },
           "name": "SD",
           "description": "HV:190 · Unverified"
-        },
-        {
-          "url": "https://tvsen6.aynaott.com/foodnetwork/index.m3u8?e=1784102622&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=dabd0667017770543635be4bb1f63c22",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:TVSEN6 · Unverified"
         }
       ]
     },
@@ -5433,6 +5521,14 @@
           "description": "HV:EDGE01"
         },
         {
+          "url": "http://maxotts.maxdigitaltv.com/x-media/C88/master.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:MAXOTTS · Unverified"
+        },
+        {
           "url": "http://45.167.1.138:8000/play/a03k",
           "behaviorHints": {
             "notWebReady": true
@@ -5519,14 +5615,6 @@
           },
           "name": "SD",
           "description": "HV:BL · Unverified"
-        },
-        {
-          "url": "http://maxotts.maxdigitaltv.com/x-media/C88/master.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:MAXOTTS · Unverified"
         }
       ]
     },
@@ -5716,45 +5804,12 @@
           "description": "HV:BL · Unverified"
         },
         {
-          "url": "https://tvsen5.aynaott.com/cartoonnetwork/index.m3u8?e=1784102579&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=9563d33da06516fd262e9156a110a8d8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:TVSEN5 · Unverified"
-        },
-        {
           "url": "http://maxotts.maxdigitaltv.com/x-media/C119/master.m3u8",
           "behaviorHints": {
             "notWebReady": true
           },
           "name": "HD",
           "description": "HV:MAXOTTS · Unverified"
-        }
-      ]
-    },
-    {
-      "id": "ustv-f4ce7266-386e-4563-872e-21576026999a",
-      "tvgId": "",
-      "name": "Discovery Family",
-      "country": "USA",
-      "countryCode": "us",
-      "genre": "Kids",
-      "logo": "https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/discovery-family-us.png",
-      "time": null,
-      "type": "tv",
-      "poster": "https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/posters/usa/discovery-family-us.png",
-      "genres": [
-        "Kids"
-      ],
-      "streams": [
-        {
-          "url": "https://tvsen5.aynaott.com/discoveryfamily/index.m3u8?e=1784102581&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=7551ec4daacd3d773ab2a992615f1f6c",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:TVSEN5 · Unverified"
         }
       ]
     },
@@ -5974,7 +6029,16 @@
       "genres": [
         "Kids"
       ],
-      "streams": []
+      "streams": [
+        {
+          "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5MjgzNDQ3OTB9",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "HD",
+          "description": "HV:CHUNK"
+        }
+      ]
     },
     {
       "id": "ustv-d3b8fac9-8b97-485f-8592-853deacfe460",
@@ -6921,6 +6985,14 @@
           "description": "HV:JMP2 · Unverified"
         },
         {
+          "url": "http://maxotts.maxdigitaltv.com/x-media/C202/master.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:MAXOTTS · Unverified"
+        },
+        {
           "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/ldsAAAAAA-timeline-samsungau/playlist.m3u8",
           "behaviorHints": {
             "notWebReady": true
@@ -6951,14 +7023,6 @@
           },
           "name": "SD",
           "description": "HV:CDN-UW2-PROD · Unverified"
-        },
-        {
-          "url": "http://maxotts.maxdigitaltv.com/x-media/C202/master.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:MAXOTTS · Unverified"
         },
         {
           "url": "https://lds-timeline-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lds-timeline-rakuten/CDN/master.m3u8?ads_amagi_channel_id=731&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=history&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=51.89.194.151&ads_market=uk&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=history-hit_uk&ads_rtv_content_id=2916&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=05ca664c-0e1e-4c3b-8a86-7ac07c247518&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor",

@@ -33,15 +33,15 @@
       "description": "🔴 LIVE • TD-TV\nHV:JMP2 · Unverified"
     },
     {
-      "url": "http://31.43.191.125:8080/live/restream/restream/154946.ts",
+      "url": "http://maxotts.maxdigitaltv.com/x-media/C241/master.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
       "name": "☀️ 1080P Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:31 · Unverified"
+      "description": "🔴 LIVE • TD-TV\nHV:MAXOTTS · Unverified"
     },
     {
-      "url": "http://31.43.191.125:8080/live/restream/restream/154948.ts",
+      "url": "http://31.43.191.125:8080/live/restream/restream/154946.ts",
       "behaviorHints": {
         "notWebReady": true
       },
