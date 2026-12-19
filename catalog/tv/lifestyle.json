@@ -131,6 +131,14 @@
           "description": "HV:EDGE01"
         },
         {
+          "url": "https://jmp2.uk/plu-6b08383c28dc3e615215f16e.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:JMP2 · Unverified"
+        },
+        {
           "url": "http://205.235.6.29:8000/play/a0ym/index.m3u8",
           "behaviorHints": {
             "notWebReady": true
@@ -218,6 +226,14 @@
           },
           "name": "SD",
           "description": "HV:MAXOTTS · Unverified"
+        },
+        {
+          "url": "https://jmp2.uk/plu-6b08381d28e76fad5af32671.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:JMP2 · Unverified"
         },
         {
           "url": "http://45.167.1.138:8000/play/a03k",

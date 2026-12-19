@@ -24,20 +24,20 @@
           "description": "HV:23"
         },
         {
-          "url": "https://toy.vcdn.fyi/boomreborn/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:TOY"
-        },
-        {
           "url": "http://181.119.215.61:8000/play/a0g0/index.m3u8",
           "behaviorHints": {
             "notWebReady": true
           },
           "name": "SD",
           "description": "HV:181 · Unverified"
+        },
+        {
+          "url": "https://toy.vcdn.fyi/boomreborn/index.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:TOY · Unverified"
         }
       ]
     },
@@ -385,7 +385,7 @@
             "notWebReady": true
           },
           "name": "HD",
-          "description": "HV:CHUNK"
+          "description": "HV:CHUNK · Unverified"
         }
       ]
     },
@@ -520,14 +520,6 @@
         },
         {
           "url": "https://jmp2.uk/plu-60f5fabf0721880007cd50e3.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:JMP2 · Unverified"
-        },
-        {
-          "url": "https://jmp2.uk/plu-645951c0e94c38000802d2cb.m3u8",
           "behaviorHints": {
             "notWebReady": true
           },

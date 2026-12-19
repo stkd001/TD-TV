@@ -644,6 +644,14 @@
           "description": "HV:AMG00841-AMG · Unverified"
         },
         {
+          "url": "https://amg01515-amg01515c89-amgplt0023.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg01515-amg01515c89-amgplt0023/playlist.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "SD",
+          "description": "HV:AMG01515-AMG · Unverified"
+        },
+        {
           "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-historyhit-lgfi/playlist.m3u8",
           "behaviorHints": {
             "notWebReady": true
@@ -658,14 +666,6 @@
           },
           "name": "SD",
           "description": "HV:LDS-TIMELINE · Unverified"
-        },
-        {
-          "url": "https://amg01515-amg01515c89-amgplt0023.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg01515-amg01515c89-amgplt0023/playlist.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "SD",
-          "description": "HV:AMG01515-AMG · Unverified"
         }
       ]
     },

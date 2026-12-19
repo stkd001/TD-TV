@@ -17,6 +17,14 @@
       "description": "🔴 LIVE • TD-TV\nHV:MAXOTTS · Unverified"
     },
     {
+      "url": "https://jmp2.uk/plu-6b08381d28e76fad5af32671.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "☀️ SD Sunroom",
+      "description": "🔴 LIVE • TD-TV\nHV:JMP2 · Unverified"
+    },
+    {
       "url": "http://45.167.1.138:8000/play/a03k",
       "behaviorHints": {
         "notWebReady": true
@@ -39,14 +47,6 @@
       },
       "name": "☀️ SD Sunroom",
       "description": "🔴 LIVE • TD-TV\nHV:158 · Unverified"
-    },
-    {
-      "url": "http://38.190.100.202:8000/play/a02k/index.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "☀️ SD Sunroom",
-      "description": "🔴 LIVE • TD-TV\nHV:38 · Unverified"
     }
   ]
 }
